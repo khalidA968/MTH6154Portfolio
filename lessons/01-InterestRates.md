@@ -23,9 +23,8 @@ notes), worked step by step.
 
 ### Exercise 1.x (from Exercise Sheet 1)
 
-Question, then your solution.
-
 Question 1:
+
 Suppose you put £700 in a bank account with nominal interest rate 3%.
 
   How much money will be in the bank account three years from now if the interest is:
@@ -80,6 +79,13 @@ $t = \frac{ln(\frac{10}{7})}{ln(1.0302)}$
 t = 11.99 years ~ 12 years
 
 Question 3 Goes Here
+
+Suppose $P$ is deposited in a bank account with interest continuously compounded at rate(t). Write down an expression, in terms of r(t), for:
+
+  (a) The yield curve $\bar{t}(t)$.
+
+  (b) The bank balance at time.
+
 
 3 a) $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
 
