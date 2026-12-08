@@ -30,7 +30,7 @@ Remark: In general you cannot find the IRR with a closed formula, but in this ca
 
 **Solution:**
 
-1)  $P = \sum{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
+1)  $P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
 
 
 
