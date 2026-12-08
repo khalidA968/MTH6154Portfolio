@@ -19,7 +19,13 @@ A situation you made up (your own numbers, not the ones in the lecture
 notes), worked step by step.
 
 ## Solved exercises
-before maths
+
+
+### Exercise 1.x (from Exercise Sheet 1)
+
+Question, then your solution.
+
+Question 1 Goes Here
 
 1 a) i) 700 X (1.03)^3 = 765
 
@@ -51,14 +57,12 @@ before maths
      t = ln(10/7) / ln(1.0302)
      t = 11.99 years ~ 12 years
 
+Question 3 Goes Here
+
 3 a) r(dash)(t) = 1/t (integral from 0 to t)(r(u) du)
 
 3 b) bank balance at time t P(t) = P(0) x e^(integral from 0 to t (r(u) du)
 
-
-### Exercise 1.x (from Exercise Sheet 1)
-
-Question, then your solution.
 
 ## Spreadsheet
 
