@@ -63,29 +63,34 @@ By comparing the present values of the pay packages, determine which company off
 
 **Solution:**
 
-$2_{i})   r = 0.00375$
+
+$2_{i})         r = 0.00375$
 
    $PV(A) = \frac{65000}{1+r} + \frac{75000}{(1+r)^{2}} + \frac{115000}{(1+r)^{3}}$
 
-   $PV(A) = 235302$
+   $PV(A) = £235302$
 
    $PV(B) = 15000+ \frac{79000}{1+r} + \frac{79000}{(1+r)^{2}} + \frac{79000}{(1+r)^{3}}$
 
-   $PV(B) = 235276$
+   $PV(B) = £235276$
+   
 
-   235302 > 235276 Therefore Company A's offer is better
+   £235302 > £235276 Therefore Company A's offer is better
 
-$2_{ii})$  
+
+
+$2_{ii})$                  
 
    $PV(A) = \frac{65000}{e^{0.0375}} + \frac{75000}{e^{0.0375*2}} + \frac{115000}{e^{0.0375*3}}$
 
-   $PV(A) = 234952$
+   $PV(A) = £234952$
 
    $PV(B) = 15000+ \frac{79000}{e^{0.0375}} + \frac{79000}{e^{0.0375*2}} + \frac{79000}{e^{0.0375*3}}$
 
-   $PV(B) = 234978$
+   $PV(B) = £234978$
+  
 
-   234978 > 234952 Therefore Company B's offer is better
+   £234978 > £234952 Therefore Company B's offer is better
 
    
 
