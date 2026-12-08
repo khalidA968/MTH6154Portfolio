@@ -51,11 +51,15 @@ Question 1 Goes Here
 
 1 c) iv) 1.03%
 
-1 d) $700(1.0302)^(t) = 1000$
-     $(1.0302)^(t) = \frac{10}{7}$
-     $tln(1.0302) = ln(\frac{10}{7})$
-     $t = \frac{ln(\frac{10}{7})}{ln(1.0302)}$
-     t = 11.99 years ~ 12 years
+1 d) $700(1.0302)^{t} = 1000$
+
+   $(1.0302)^{t} = \frac{10}{7}$
+ 
+   $tln(1.0302) = ln(\frac{10}{7})$
+     
+   $t = \frac{ln(\frac{10}{7})}{ln(1.0302)}$
+     
+   t = 11.99 years ~ 12 years
 
 Question 3 Goes Here
 
