@@ -26,9 +26,12 @@ notes), worked step by step.
 Calculate the internal rate of return of an investment that, for an initial £1000, gives payments of £500 at the end of the second year and £750 at the end of the fourth year.
 
 Remark: In general you cannot find the IRR with a closed formula, but in this case you can.
-  
+
+
 
 **Solution:**
+
+
 
   $1)    P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
    
@@ -44,6 +47,7 @@ Remark: In general you cannot find the IRR with a closed formula, but in this ca
     
    r= 0.073 = 7.3% 
     
+
 
 **Question 2:**
 
@@ -81,11 +85,11 @@ $2_{i})         r = 0.00375$
 
 $2_{ii})$                  
 
-   $PV(A) = \frac{65000}{e^{0.0375}} + \frac{75000}{e^{0.0375*2}} + \frac{115000}{e^{0.0375*3}}$
+   $PV(A) = \frac{65000}{k}} + \frac{75000}{e^{0.0375*2}} + \frac{115000}{e^{0.0375*3}}$
 
    $PV(A) = £234952$
 
-   $PV(B) = 15000+ \frac{79000}{e^{0.0375}} + \frac{79000}{e^{0.0375*2}} + \frac{79000}{e^{0.0375*3}}$
+   $PV(B) = 15000 + \frac{79000}{e^{0.0375}} + \frac{79000}{e^{0.0375*2}} + \frac{79000}{e^{0.0375*3}}$
 
    $PV(B) = £234978$
   
