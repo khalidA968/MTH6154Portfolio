@@ -19,6 +19,22 @@ A situation you made up (your own numbers, not the ones in the lecture
 notes), worked step by step.
 
 ## Solved exercises
+before maths
+1 a) i) 700 X (1.03)^3 = 765
+1 a) ii) 700 X (1 + 0.03/12)^36 = 766
+1 a) iii) 700 X (1 + 0.03/2)6 = 765
+1 a) iv) 700 X e^0.09 = 766
+
+1 b) i) 3%
+1 b) ii) (1 + 0.03/12)^12 - 1 = 3.04%
+1 b) iii) (1 + 0.03/2^2 - 1 = 3.02%
+1 b) iv) e^0.03 -1 = 3.05%
+
+1 c) i)
+1 b) ii)
+1 b) iii)
+1 b) iv)
+
 
 ### Exercise 1.x (from Exercise Sheet 1)
 
