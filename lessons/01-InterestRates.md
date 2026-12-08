@@ -46,7 +46,7 @@ Suppose you put £700 in a bank account with nominal interest rate 3%.
 
 **Solution:**
 
-$1_{)a}_{)i}$  $700(1.03)^3 = 765$
+$1_{a_{i}}$  $700(1.03)^3 = 765$
 
 1 a) ii) $700(1 + \frac{0.03}{12})^{36} = 766$
 
