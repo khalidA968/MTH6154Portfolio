@@ -30,19 +30,19 @@ Remark: In general you cannot find the IRR with a closed formula, but in this ca
 
 **Solution:**
 
-1)  $P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
+  $P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
    
-    $1000 = \frac{500}{(1+r)^2} + \frac{750}{(1+r)^4}$
+   $1000 = \frac{500}{(1+r)^2} + \frac{750}{(1+r)^4}$
     
-    $u = 1+r$
+   $u = 1+r$
     
-    $1000u^4 - 500u^2 - 750 = 0$
+   $1000u^4 - 500u^2 - 750 = 0$
     
-    $u = 1.073$
+   $u = 1.073$
     
-    $1+r = 1.073$
+   $1+r = 1.073$
     
-    $r= 0.073 = 7.3%$
+   $r= 0.073 = $7.3%
     
 
 **Question 2:**
