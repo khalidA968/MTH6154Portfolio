@@ -23,24 +23,9 @@ notes), worked step by step.
 
 **Question 1:**
 
-Suppose you put £700 in a bank account with nominal interest rate 3%.
+Find the duration of a perpetuity. 
 
-  How much money will be in the bank account three years from now if the interest is:
-
-  (i) Compounded annually?
-
-  (ii) Compounded monthly?
-
-  (iii) Compounded semi-annually?
-
-  (iv) Compounded continuously?
-
-  Find the effective interest rates **$r_{eff}$** for each case (i)–(iv) from part (a).
-
-  Suppose the inflation rate is **$r_{inf}$** = 2%. Calculate the ‘inflation adjusted interest rate’ for each case (i)–(iv) from part (a).
-
-  Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1000?
-  
+Before any calculation, try to guess intuitively what happens to the duration if the interest rate is very large or very small.
 
 **Solution:**
 
@@ -86,13 +71,24 @@ t = 11.99 years ~ 12 years
 
 
 
-**Question 3:**
+**Question 2:**
 
-Suppose **$P$** is deposited in a bank account with interest continuously compounded at rate $r(t)$. Write down an expression, in terms of $r(t)$, for:
+Suppose the nominal interest rate is 4% and is continuously compounded. Compute the
 
-  (a) The yield curve $\bar{t}(t)$.
+  present value,
+  
+  duration,
+  
+  effective duration, and
+  
+  convexity
 
-  (b) The bank balance at time.
+of the following cash-flow streams:
+
+  (a) An investment that pays you £1000 at the end of year 2 and £500 at the end of year 3.
+
+  (b) A liability that requires you to pay £1500 at the end of years 3 and 4.
+
   
 
 **Solution:**
