@@ -77,11 +77,13 @@ t = 11.99 years ~ 12 years
 After graduation you have two job offers, both for a fixed term of 3 years:
 
   Company A offers you a salary of £65000 at the end of the first year, £75000 at the end of the second year,and £115000 at the end of your final year.
+  
   Company B offers you a signing bonus of £15000 when you start the job, and then a constant salary of £79000 at the end of each of the three years.
 
 By comparing the present values of the pay packages, determine which company offers the better deal if the interest rate is and is compounded
 
   (i) annually,
+  
   (ii) continuously.
 
   
