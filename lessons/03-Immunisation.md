@@ -85,6 +85,7 @@ Suppose the nominal interest rate is 4% and is continuously compounded. Compute 
 
 of the following cash-flow streams:
 
+
   (a) An investment that pays you £1000 at the end of year 2 and £500 at the end of year 3.
 
   (b) A liability that requires you to pay £1500 at the end of years 3 and 4.
