@@ -24,6 +24,10 @@ notes), worked step by step.
 
 Question, then your solution.
 
+Question 1 Goes Here
+
+Question 2 Goes Here
+
 ## Spreadsheet
 
 [01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
