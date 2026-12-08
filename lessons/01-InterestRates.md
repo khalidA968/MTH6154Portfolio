@@ -25,7 +25,25 @@ notes), worked step by step.
 
 Question, then your solution.
 
-Question 1 Goes Here
+Question 1:
+Suppose you put £700 in a bank account with nominal interest rate 3%.
+
+  How much money will be in the bank account three years from now if the interest is:
+
+  (i) Compounded annually?
+
+  (ii) Compounded monthly?
+
+  (iii) Compounded semi-annually?
+
+  (iv) Compounded continuously?
+
+  Find the effective interest rates r_{eff} for each case (i)–(iv) from part (a).
+
+  Suppose the inflation rate is r_{inf} = 2%. Calculate the ‘inflation adjusted interest rate’ for each case (i)–(iv) from part (a).
+
+  Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1000?
+
 
 1 a) i) $700(1.03)^3 = 765$
 
