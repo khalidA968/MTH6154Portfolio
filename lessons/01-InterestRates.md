@@ -37,9 +37,9 @@ Suppose you put £700 in a bank account with nominal interest rate 3%.
 
   (iv) Compounded continuously?
 
-  Find the effective interest rates $r_{eff}$ for each case (i)–(iv) from part (a).
+  Find the effective interest rates **$r_{eff}$** for each case (i)–(iv) from part (a).
 
-  Suppose the inflation rate is $r_{inf}$ = 2%. Calculate the ‘inflation adjusted interest rate’ for each case (i)–(iv) from part (a).
+  Suppose the inflation rate is **$r_{inf}$** = 2%. Calculate the ‘inflation adjusted interest rate’ for each case (i)–(iv) from part (a).
 
   Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1000?
 
@@ -80,7 +80,7 @@ t = 11.99 years ~ 12 years
 
 Question 3 Goes Here
 
-Suppose $P$ is deposited in a bank account with interest continuously compounded at rate(t). Write down an expression, in terms of r(t), for:
+Suppose **$P$** is deposited in a bank account with interest continuously compounded at rate $r(t)$. Write down an expression, in terms of $r(t)$, for:
 
   (a) The yield curve $\bar{t}(t)$.
 
