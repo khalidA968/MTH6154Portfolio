@@ -65,7 +65,7 @@ Question 3 Goes Here
 
 3 a) $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
 
-3 b) bank balance at time t $P(t) = P(0)e^((\int{0}^{t} r(u)du))
+3 b) bank balance at time t $P(t) = P(0)e^((\int{0}^{t} r(u)du))$
 
 
 ## Spreadsheet
