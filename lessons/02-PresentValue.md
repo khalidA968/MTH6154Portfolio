@@ -30,7 +30,7 @@ Remark: In general you cannot find the IRR with a closed formula, but in this ca
 
 **Solution:**
 
-  $1) P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
+  $1)    P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
    
    $1000 = \frac{500}{(1+r)^2} + \frac{750}{(1+r)^4}$
     
@@ -63,15 +63,31 @@ By comparing the present values of the pay packages, determine which company off
 
 **Solution:**
 
-$
+$2_{i}   r = 0.00375$
 
-$3a)$ $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
+   $PV(A) = \frac{65000}{1+r} + \frac{75000}{(1+r)^{2}} + \frac{115000}{(1+r)^{3}}$
 
+   $PV(A) = 235302$
 
+   $PV(B) = 15000+ \frac{79000}{1+r} + \frac{79000}{(1+r)^{2}} + \frac{79000}{(1+r)^{3}}$
 
-$3b)$ Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
+   $PV(B) = 235276$
 
+   235302 > 235276 Therefore Company A's offer is better
 
+$2_{ii}  
+
+   $PV(A) = \frac{65000}{e^{0.0375}} + \frac{75000}{e^{0.0375*2}} + \frac{115000}{e^{0.0375*3}}$
+
+   $PV(A) = 234952$
+
+   $PV(B) = 15000+ \frac{79000}{e^{0.0375}} + \frac{79000}{e^{0.0375*2}} + \frac{79000}{e^{0.0375*3}}$
+
+   $PV(B) = 234978$
+
+   234978 > 234952 Therefore Company B's offer is better
+
+   
 
 ## Spreadsheet
 
