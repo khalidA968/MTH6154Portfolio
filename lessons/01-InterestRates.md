@@ -27,7 +27,7 @@ Question, then your solution.
 
 Question 1 Goes Here
 
-1 a) i) 700 X (1.03)^3 = 765
+1 a) i) $700(1.03)^3$ = 765
 
 1 a) ii) 700 X (1 + 0.03/12)^36 = 766
 
