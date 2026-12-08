@@ -42,7 +42,7 @@ Remark: In general you cannot find the IRR with a closed formula, but in this ca
     
    $1+r = 1.073$
     
-   $r= 0.073 = $7.3%
+   r= 0.073 = 7.3%
     
 
 **Question 2:**
