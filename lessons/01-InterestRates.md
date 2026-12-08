@@ -63,8 +63,9 @@ t = 11.99 years ~ 12 years
 
 Question 3 Goes Here
 
-3 a) \bar{r}(t) = $1/t \int_{0}^{t} r(u)du$
-3 b) bank balance at time t P(t) = P(0) x e^(integral from 0 to t (r(u) du)
+3 a) $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
+
+3 b) bank balance at time t $P(t) = P(0)e^((\int{0}^{t} r(u)du))
 
 
 ## Spreadsheet
