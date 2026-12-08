@@ -48,9 +48,9 @@ Suppose you put £700 in a bank account with nominal interest rate 3%.
 
 $1a_{i})$  $700(1.03)^3 = 765$
 
-1 a) ii) $700(1 + \frac{0.03}{12})^{36} = 766$
+$1a_{ii})$ $700(1 + \frac{0.03}{12})^{36} = 766$
 
-1 a) iii) $700(1+\frac{0.03}{2})^6 = 765$
+$1a_{iii})$ $700(1+\frac{0.03}{2})^6 = 765$
 
 1 a) iv) $700e^{0.09} = 766$
 
