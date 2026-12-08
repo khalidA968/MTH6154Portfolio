@@ -42,10 +42,11 @@ Suppose you put £700 in a bank account with nominal interest rate 3%.
   Suppose the inflation rate is **$r_{inf}$** = 2%. Calculate the ‘inflation adjusted interest rate’ for each case (i)–(iv) from part (a).
 
   Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1000?
+  
 
 **Solution:**
 
-1 a) i) $700(1.03)^3 = 765$
+$1_(a)_(i)$  $700(1.03)^3 = 765$
 
 1 a) ii) $700(1 + \frac{0.03}{12})^{36} = 766$
 
@@ -86,6 +87,7 @@ Suppose **$P$** is deposited in a bank account with interest continuously compou
   (a) The yield curve $\bar{t}(t)$.
 
   (b) The bank balance at time.
+  
 
 **Solution:**
 
