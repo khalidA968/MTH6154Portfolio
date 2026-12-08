@@ -30,13 +30,8 @@ Remark: In general you cannot find the IRR with a closed formula, but in this ca
 
 **Solution:**
 
-$1a_{i})$    $700(1.03)^3 = 765$
+1)  $P = \sum{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}
 
-$1a_{ii})$   $700(1 + \frac{0.03}{12})^{36} = 766$
-
-$1a_{iii})$  $700(1+\frac{0.03}{2})^6 = 765$
-
-$1a_{iv})$    $700e^{0.09} = 766$
 
 
 
