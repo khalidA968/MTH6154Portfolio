@@ -45,6 +45,16 @@ before maths
 
 1 c) iv) 1.03%
 
+1 d) 700 x (1.0302)^t = 1000
+     (1.0302)^t = 10/7
+     t x ln(1.0302) = ln(10/7)
+     t = ln(10/7) / ln(1.0302)
+     t = 11.99 years ~ 12 years
+
+3 a) r(dash)(t) = 1/t (integral from 0 to t)(r(u) du)
+
+3 b) bank balance at time t P(t) = P(0) x e^(integral from 0 to t (r(u) du)
+
 
 ### Exercise 1.x (from Exercise Sheet 1)
 
