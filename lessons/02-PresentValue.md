@@ -23,23 +23,9 @@ notes), worked step by step.
 
 **Question 1:**
 
-Suppose you put £700 in a bank account with nominal interest rate 3%.
+Calculate the internal rate of return of an investment that, for an initial £1000, gives payments of £500 at the end of the second year and £750 at the end of the fourth year.
 
-  How much money will be in the bank account three years from now if the interest is:
-
-  (i) Compounded annually?
-
-  (ii) Compounded monthly?
-
-  (iii) Compounded semi-annually?
-
-  (iv) Compounded continuously?
-
-  Find the effective interest rates **$r_{eff}$** for each case (i)–(iv) from part (a).
-
-  Suppose the inflation rate is **$r_{inf}$** = 2%. Calculate the ‘inflation adjusted interest rate’ for each case (i)–(iv) from part (a).
-
-  Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1000?
+Remark: In general you cannot find the IRR with a closed formula, but in this case you can.
   
 
 **Solution:**
@@ -86,13 +72,18 @@ t = 11.99 years ~ 12 years
 
 
 
-**Question 3:**
+**Question 2:**
 
-Suppose **$P$** is deposited in a bank account with interest continuously compounded at rate $r(t)$. Write down an expression, in terms of $r(t)$, for:
+After graduation you have two job offers, both for a fixed term of 3 years:
 
-  (a) The yield curve $\bar{t}(t)$.
+  Company A offers you a salary of £65000 at the end of the first year, £75000 at the end of the second year,and £115000 at the end of your final year.
+  Company B offers you a signing bonus of £15000 when you start the job, and then a constant salary of £79000 at the end of each of the three years.
 
-  (b) The bank balance at time.
+By comparing the present values of the pay packages, determine which company offers the better deal if the interest rate is and is compounded
+
+  (i) annually,
+  (ii) continuously.
+
   
 
 **Solution:**
