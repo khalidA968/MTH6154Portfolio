@@ -51,7 +51,7 @@ $V_{T} = D(T)$
 
 It is the IRR of the bond and the unique solution to the equation:
 
-$P_{0} = \sum_{i=1}^{n} \frac{c_{i}}{(1+r_{i})^{t_{i}}} + \frac{RP{(1+r)^{T}}}$
+$P_{0} = \sum_{i=1}^{n} \frac{c_{i}}{(1+r_{i})^{t_{i}}} + \frac{RP}{(1+r)^{T}}$
 
 
 **Interest Rates**
@@ -67,11 +67,11 @@ solving for $s_{T}$ will result in the spot rate curve
 
 A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees to place the principle in a loan/deposit with an $r_{\text{eff}}$ of $f$ for the full duration.
 
-A principle $P$ at time $n_{1}$ will be worth $P(1+f)^(n_{2} - n_{1})$ at time $n_{2}$.
+A principle $P$ at time $n_{1}$ will be worth $P(1+f)^{n_{2} - n_{1}}$ at time $n_{2}$.
 
 After signing the agreement the party must deposit the money and $f$ is determined using today's spot rate:
 
-$(1+f)^(n_{2} - n_{1})$ at time $n_{2} = \frac{(1+s_{n2})^{n_{2}}}{(1+s_{n1})^{n_{1}}}
+$(1+f)^{n_{2} - n_{1}}$ at time $n_{2} = \frac{(1+s_{n_{2}})^{n_{2}}}    {(1+s_{n_{1}})^{n_{1}}}$
 
 
 
