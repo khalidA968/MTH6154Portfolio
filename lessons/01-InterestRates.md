@@ -28,9 +28,9 @@ Variable interest rates always assume a continuously compounded r.
 
 r(t) = interest rate at time t
 
-r(t) = $\frac{P'(t)}{P(t)} = \frac{\delta principle function at time t}{principle function at time t}$
+r(t) = $\frac{P'(t)}{P(t)} = \frac{\delta\principle\function\at\time\t}{principle\function\at\time\t}$
 
-$P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
+P(t) = P(0)$e^{\int_{0}^{t} r(u)du}$
 
 **Yield Curve**
 
@@ -40,9 +40,9 @@ $\bar{r}(t) = \frac{1}{t}\int_{0}^{t} r(u)d(u)$
 
 Using this, we can rewrite the P(t) and r_{eff} formulas as:
 
-$P(t) = P(0)e^{\bar{r}(t)t}$
+P(t) = P(0)$e^{\bar{r}(t)t}$
 
-$r_eff{T} = e^{\bar{r}(T)} - 1$
+r_eff{T} = $e^{\bar{r}(T)} - 1$
 
 
 
