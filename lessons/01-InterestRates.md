@@ -19,6 +19,7 @@ If it is compounded continuously:
 $r_{\text{eff}} = e^r - 1 \text{ as } lim_{n}^{\infty} P(1+\frac{r}{n})^n \approx Pe^r$
 
 **Inflation**
+
 $r_{inf}  = \text{inflation rate}$
 
 $r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r}$
