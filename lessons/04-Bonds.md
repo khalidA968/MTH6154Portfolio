@@ -56,14 +56,14 @@ $P_{0} = \sum_{i=1}^{n} \frac{c_{i}}{(1+r_{i})^{t_{i}}} + \frac{RP}{(1+r)^{T}}$
 
 **Interest Rates**
 
-\textbf{Spot Rates} are the  "effective rates" of term dependent interest rates
+$\textbf{Spot Rates}$ are the  "effective rates" of term dependent interest rates
 
 $(1+s_{T})^T = (1+r_{T})T$
 
 solving for $s_{T}$ will result in the spot rate curve
 
 
-\textbf{Forward Rate Agreement (FRA)}
+$\textbf{Forward Rate Agreement (FRA)}$
 
 A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees to place the principle in a loan/deposit with an $r_{\text{eff}}$ of $f$ for the full duration.
 
