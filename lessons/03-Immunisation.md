@@ -66,7 +66,7 @@ $1)$ First Order Immune:
 
 The cash-flow is zero order immune AND the effective durations of the asset and liability cash-flows are equal:
 
-$\nu_{A} = \nu{L}$ which is equivalent to $\tau_{A} = \tau_{L}$
+$\nu_{A} = \nu_{L}$ which is equivalent to $\tau_{A} = \tau_{L}$
 
 $1)$ Convexity: 
 
