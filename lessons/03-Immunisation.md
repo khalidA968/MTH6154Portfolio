@@ -41,18 +41,16 @@ $x = \frac{1}{(1+r)}$
 
 $\tau = r(x + 2x^2 + 3x^3 + ...) = r(\sum_{i=1}^{\infty} ix^{i})$
 
+Hint: $ \sum{}_{\infty} x^{i} = \frac{x}{1-x}$
 
+$\frac{d}{dx}(\sum{}_{\infty} x^{i}) = \frac{d}{dx}(\frac{x}{1-x})$
 
+$ \sum{}_{\infty} ix^{i-1} = \frac{ 1 - x - (-x)}{(1-x)^2} = \frac{1}{(1-x)^2}$
 
+$ \sum{}_{\infty} ix^{i} = \frac{x}{(1-x)^2}$
 
+$\tau = r(\frac{x}{(1-x)^2}) = r(\frac{\frac{1}{1+r)}{ (1 - \frac{1}{1+r})^2} = \frac{r}{\frac{r^2}{1+r}} = \frac{1+r}{r} $
 
-$1b_{i})$   3%
-
-$1b_{ii})$    $(1 + \frac{0.03}{12})^{12} - 1 = 0.0304 = 3.04%$
-
-$1b_{iii})$    $(1 + \frac{0.03}{2})^2 - 1 = 0.0302 = 3.02%$
-
-$1b_{iv})$    $e^{0.03} -1 = 0.0305 = 3.05%$
 
 
 
