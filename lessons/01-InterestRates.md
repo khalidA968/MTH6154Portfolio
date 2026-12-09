@@ -16,7 +16,7 @@ $r_{\text{eff}}$ = the equivalent interest rate if the Principle was compounded 
 
 If it is compounded continuously:
 
-$r_{\text{eff}} = e^r - 1 \text{ as } lim_{n}^{\infty} P(1+\frac{r}{n})^n ~ Pe^r$
+$r_{\text{eff}} = e^r - 1 \text{ as } lim_{n}^{\infty} P(1+\frac{r}{n})^n \approx Pe^r$
 
 **Inflation**
 
