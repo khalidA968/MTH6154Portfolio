@@ -10,6 +10,11 @@ Risk Management: manipulating cash flows to minimise exposure to market fluctuat
 
 Hedging: entering into transactions to manage risk
 
+
+**First Order Properties**
+
+
+
 Let $V(r)$ be the Present Value of a cash flow at interest rate r
 
 Given $V(r) > 0$
@@ -22,7 +27,56 @@ This is nice comparison measure as it is unitless, and since $V(r)$ is decreasin
 
 $2)$ Duration of a Cash-flow stream:
 
-$\tau = \frac{\sum_{i=1}^{m} C_{i}D(t_{i})t_{i}}{\sum_{i=1}^{\im} C_{i}D(t_{i})}$
+$\tau = \frac{\sum_{i=1}^{m} C_{i}D(t_{i})t_{i}}{\sum_{i=1}^{m} C_{i}D(t_{i})}$
+
+Given $C_{i}$ > 0 $\tau$ is also the weighted average of times $t_{i}$
+
+$\tau = \frac{w_{1}t_{1} + w_{2}t_{2} + .... + w_{m}t_{m}}{t_{1} + t_{2} + .... + t_{m}}$
+
+
+**Second Order Properties**
+
+Proposition:
+
+There exists a constant $c_{0} \text{s.t.} \nu = c_{0}\tau$
+
+If interest rate is continuously compounded then $c_{0} = 1$ and $\nu = \tau$
+
+Otherwise, $\nu = \frac{n}{(1+r)}\tau
+
+Note: A cash flow with the same $V(r)$ but a larger duration will decrease faster with r than the other
+
+
+$3)$ Convexity:
+
+$c =  \frac{V''(r)}{V(r)}$
+
+f interest rate is continuously compounded then $c = \frac{\sum_{i=1}{m} (t_{i})^2C_{i}e^{-rt_{i}}}{C_{i}e^{-rt_{i}}}$
+
+
+**Redington immunisation**
+
+A cash-flow is redington immune if it satisfies 3 properties
+
+$1)$ Zero Order Immune: 
+
+$PV(\text{assets}) = PV(\text{liabilities})$   or  $V_{A}(r_{0}) = V_{L}(r_{0})$
+
+$1)$ First Order Immune:
+
+The cash-flow is zero order immune AND the effective durations of the asset and liability cash-flows are equal:
+
+$\nu_{A} = \nu{L}$ which is equivalent to $\tau_{A} = \tau{L}$
+
+$1)$ Convexity: 
+
+The convexities of all the assets is greater than or equal to the convexities of all the liabilities
+
+$C_{A} \geq C_{L}$
+
+
+
+If a cash-flow is redington immune, small changes in $r$ (market fluctuations) don't decrease $V(r)$
 
 
 
