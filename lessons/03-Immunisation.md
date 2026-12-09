@@ -23,7 +23,7 @@ $1)$  Effective Duration:
 
 $\nu = \frac{-V'(r)}{V(r)}$
 
-This is nice comparison measure as it is unitless, and since $V(r)$ is decreasing in $r$, \nu is normally positive.
+This is nice comparison measure as it is unitless, and since $V(r)$ is decreasing in $r$, $\nu$ is normally positive.
 
 $2)$ Duration of a Cash-flow stream:
 
