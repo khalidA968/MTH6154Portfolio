@@ -35,7 +35,7 @@ Examples of D(T) at different compounding frequencies:
 
 Monthly: 
 
-$\frac{1}{(1 + \frac{1}{12}r)^12T}$
+$\frac{1}{(1 + \frac{1}{12}r)^{12T}}$
 
 Continously: 
 
@@ -43,7 +43,7 @@ $\frac{1}{e^{rT}}$
 
 With instantaneous $r(t)$: 
 
-$\frac{1}{e^{/bar{r}(T)T}}$
+$\frac{1}{e^{\bar{r}(T)T}}$
 
 
 **Rates of Return**
@@ -52,7 +52,7 @@ $R = \frac{P_{\text{final}} - P}{P}$
 
 However Rates of return is a poor way of comparing investments.
 
-Annualised rate of return $r = \frac{R}{T} is also not the best method of comparison.
+Annualised rate of return $r = \frac{R}{T}$ is also not the best method of comparison.
 
 It is best to consider an equivalent effective interest rate $r$ that a bank would need to offer to match the investment return.
 
@@ -60,11 +60,11 @@ $r = (1+R)^{\frac{1}{T}} - 1$
 
 This is known as the Internal rate of return that makes $PV(a) = P$ in the bank.
 
-$P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}
+$P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
 
 Theorem: If $P > 0 , a_{i}, t_{i} > 0$ Then the equation above always have a unique solution.
 
-After solving for r. if $r > r_{\text{eff (market)}} Then the investment is a good one$ 
+After solving for r. if $r > r_{\text{eff (market)}}$ Then the investment is a good one
 
 
 
