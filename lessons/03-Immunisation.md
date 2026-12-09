@@ -29,13 +29,20 @@ Before any calculation, try to guess intuitively what happens to the duration if
 
 **Solution:**
 
-$1a_{i})$    $700(1.03)^3 = 765$
+PV(Cash flow in perpetuity) = $\frac{C}{1+r} + \frac{C}{(1+r)^2} + \frac{C}{(1+r)^3 + ...}$
 
-$1a_{ii})$   $700(1 + \frac{0.03}{12})^{36} = 766$
+$PV = \frac{C}{r}$
 
-$1a_{iii})$  $700(1+\frac{0.03}{2})^6 = 765$
+$tao = \frac{\sum_{i=1}^{m} PV(C_{i})t_{i}}{\sum_{i=1}^{m} PV(C_{i})} = \frac{$\frac{C}{1+r} + 2(\frac{C}{(1+r)^2}) + 3(\frac{C}{(1+r)^3}) + ...}{\frac{C}{r}}$
 
-$1a_{iv})$    $700e^{0.09} = 766$
+$tao = r($\frac{1}{1+r} + 2(\frac{1}{(1+r)^2}) + 3(\frac{1}{(1+r)^3) + ...)$
+
+$x = \frac{1}{(1+r)}$
+
+$tao = r(x + 2x^2 + 3x^3 + ...) = r(\sum_{i=1}^{infinity} ix^{i})$
+
+
+
 
 
 
