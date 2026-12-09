@@ -81,9 +81,9 @@ of the following cash-flow streams:
 
 **Solution:**
 
-$2_{a})
+$2_{a})$
 
-PV = \frac{1000}{e^{0.08}} + \frac{500}{e^{0.12}} = £1370$
+$PV = \frac{1000}{e^{0.08}} + \frac{500}{e^{0.12}} = £1370$
 
 $\tau = \nu$ as $c_{0} = 1$ if continuously compounded 
 
@@ -93,9 +93,9 @@ $c = \frac{\frac{4000}{e^{0.08}} + \frac{4500}{e^{0.12}}}{1370} = 5.61 years$
 
 
 
-$2_{b})
+$2_{b})$
 
-PV = \frac{1500}{e^{0.12}} + \frac{500}{e^{0.16}} = £2609$
+$PV = \frac{1500}{e^{0.12}} + \frac{500}{e^{0.16}} = £2609$
 
 $\tau = \nu = \frac{\frac{4500}{e^{0.12}} + \frac{6000}{e^{0.16}}}{2609} = 3.49 years$
 
