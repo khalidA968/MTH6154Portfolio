@@ -22,7 +22,7 @@ This is nice comparison measure as it is unitless, and since $V(r)$ is decreasin
 
 $2)$ Duration of a Cash-flow stream:
 
-$\tau = \frac{\sum_{i=1}^{\infty} C_{i}D(t_{i})t_{i}}{\sum_{i=1}^{\infty} PV(C_{i})}$
+$\tau = \frac{\sum_{i=1}^{m} C_{i}D(t_{i})t_{i}}{\sum_{i=1}^{\im} C_{i}D(t_{i})}$
 
 
 
