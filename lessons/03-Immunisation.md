@@ -51,28 +51,10 @@ $\sum_{i=1}^{\infty} (ix^{i}) = \frac{x}{(1-x)^2}$
 
 $\tau = r(\frac{x}{(1-x)^2}) = r(\frac{\frac{1}{1+r}}{ (1 - \frac{1}{1+r})^2} = \frac{r}{\frac{r^2}{1+r}} = \frac{1+r}{r} $
 
+$\tau = \frac{1+r}{r} $
 
+intuitively, if r is very large the duration tends to 1 and if r is very small the duration tends to infinity
 
-
-$1c_{i})$    $\frac{0.03 - 0.02}{1 + 0.02} = 0.0098 = 0.98%$
-
-$1c_{ii})$    $\frac{0.0304- 0.02}{1 + 0.02} = 0.0102 = 1.02%$
-
-$1c_{iii})$    1%
-
-$1c_{iv})$    1.03%
-
-
-
-$1d)$     $700(1.0302)^{t} = 1000$
-
-$(1.0302)^{t} = \frac{10}{7}$
-
-$tln(1.0302) = ln(\frac{10}{7})$
-
-$t = \frac{ln(\frac{10}{7})}{ln(1.0302)}$
-
-t = 11.99 years ~ 12 years
 
 
 
@@ -99,11 +81,30 @@ of the following cash-flow streams:
 
 **Solution:**
 
-$3a)$ $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
+$2_{a})  PV = \frac{1000}{e^{0.08}} + \frac{500}{e^{0.12}} = £1370$
+
+$\tau = \nu as c_{0} = 1 if continuously compounded $
+
+$\tau = \nu = \frac{\frac{2000}{e^{0.08}} + \frac{1500}{e^{0.12}}}{1370} = 2.32 years$
+
+$c = \frac{\frac{4000}{e^{0.08}} + \frac{4500}{e^{0.12}}}{1370} = 5.61 years$
 
 
 
-$3b)$ Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
+$2_{b})  PV = \frac{1500}{e^{0.12}} + \frac{500}{e^{0.16}} = £2609$
+
+$\tau = \nu = \frac{\frac{4500}{e^{0.12}} + \frac{6000}{e^{0.16}}}{2609} = 3.49 years$
+
+$c = \frac{\frac{13500}{e^{0.12}} + \frac{24000}{e^{0.16}}}{2609} = 12.4 years$
+
+
+
+
+
+
+
+
+
 
 
 ## Spreadsheet
