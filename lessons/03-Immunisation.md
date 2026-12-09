@@ -42,7 +42,7 @@ There exists a constant   $c_{0} \text{ s.t. } \nu = c_{0}\tau$
 
 If interest rate is continuously compounded then $c_{0} = 1$ and $\nu = \tau$
 
-Otherwise, $\nu = \frac{n}{(1+r)}\tau
+Otherwise, $\nu = \frac{n}{(1+r)}\tau$
 
 Note: A cash flow with the same $V(r)$ but a larger duration will decrease faster with r than the other
 
@@ -51,7 +51,7 @@ $3)$ Convexity:
 
 $c =  \frac{V''(r)}{V(r)}$
 
-f interest rate is continuously compounded then $c = \frac{\sum_{i=1}{m} (t_{i})^2C_{i}e^{-rt_{i}}}{C_{i}e^{-rt_{i}}}$
+f interest rate is continuously compounded then $c = \frac{\sum_{i=1}^{m} (t_{i})^2C_{i}e^{-rt_{i}}}{C_{i}e^{-rt_{i}}}$
 
 
 **Redington immunisation**
