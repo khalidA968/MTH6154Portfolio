@@ -16,7 +16,7 @@ $r_{\text{eff}}$ = the equivalent interest rate if the Principle was compounded 
 
 If it is compounded continuously:
 
-$r_{\text{eff}} = e^r - 1$ as $lim_{n}^{\infty} P(1+\frac{r}{n})^n ~ Pe^r$
+$r_{\text{eff}} = e^r - 1 \text{ as } lim_{n}^{\infty} P(1+\frac{r}{n})^n ~ Pe^r$
 
 **Inflation**
 
@@ -28,7 +28,7 @@ Variable interest rates always assume a continuously compounded r.
 
 $r(t)$ = interest rate at time t
 
-$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta \, text{principle function at time t}}{\text{principle function at time t}}$
+$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta text{ principle function at time t}}{\text{principle function at time t}}$
 
 $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
