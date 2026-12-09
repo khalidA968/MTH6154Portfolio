@@ -38,7 +38,7 @@ $\bar{r}(t)$ = average rate of interest over the interval 0 to t
 
 $\bar{r}(t) = \frac{1}{t}\int_{0}^{t} r(u)d(u)$
 
-Using this, we can rewrite the $P(t)$ and $r_{eff}$ formulas as:
+Using this, we can rewrite the $P(t)$ and $r_{\text{eff}}$ formulas as:
 
 $P(t) = P(0)e^{\bar{r}(t)t}$
 
