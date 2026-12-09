@@ -83,7 +83,7 @@ of the following cash-flow streams:
 
 $2_{a})  PV = \frac{1000}{e^{0.08}} + \frac{500}{e^{0.12}} = £1370$
 
-$\tau = \nu as c_{0} = 1 if continuously compounded $
+$\tau = \nu$ as $c_{0} = 1$ if continuously compounded 
 
 $\tau = \nu = \frac{\frac{2000}{e^{0.08}} + \frac{1500}{e^{0.12}}}{1370} = 2.32 years$
 
