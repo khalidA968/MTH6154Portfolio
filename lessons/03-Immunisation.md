@@ -33,13 +33,13 @@ PV(Cash flow in perpetuity) = $\frac{C}{1+r} + \frac{C}{(1+r)^2} + \frac{C}{(1+r
 
 $PV = \frac{C}{r}$
 
-$tau = \frac{\sum_{i=1}^{\infty} PV(C_{i})t_{i}}{\sum_{i=1}^{\infty} PV(C_{i})} = \frac{\frac{C}{1+r} + 2(\frac{C}{(1+r)^2}) + 3(\frac{C}{(1+r)^3}) + ...}{\frac{C}{r}}$
+$\tau = \frac{\sum_{i=1}^{\infty} PV(C_{i})t_{i}}{\sum_{i=1}^{\infty} PV(C_{i})} = \frac{\frac{C}{1+r} + 2(\frac{C}{(1+r)^2}) + 3(\frac{C}{(1+r)^3}) + ...}{\frac{C}{r}}$
 
-$tau = r(\frac{1}{1+r} + 2(\frac{1}{(1+r)^2}) + 3(\frac{1}{(1+r)^3) + ...)$
+$\tau = r(\frac{1}{1+r} + 2(\frac{1}{(1+r)^2}) + 3(\frac{1}{(1+r)^3)) + ...)$
 
 $x = \frac{1}{(1+r)}$
 
-$tau = r(x + 2x^2 + 3x^3 + ...) = r(\sum_{i=1}^{\infty} ix^{i})$
+$\tau = r(x + 2x^2 + 3x^3 + ...) = r(\sum_{i=1}^{\infty} ix^{i})$
 
 
 
