@@ -53,10 +53,11 @@ Calculate the no-arbitrage price of a 2-year bond with face-value £500,000, sem
 **Solution:**
 
 
-$7_{i})$   The numbers (0.95,0.92,0.86,0.84) are also called the coupons for the bond that occur semi-annually
+$7_{i})$    The numbers $(0.95,0.92,0.86,0.84)$ are also called the coupons for the bond that occur semi-annually
 
 
-$7_{ii})  500000(\frac{0.04}{2})$ = £10000
+
+$7_{ii})    500000(\frac{0.04}{2})$ = £10000
 
  $P = 10000(0.95+0.92+0.86+0.84)$
 
