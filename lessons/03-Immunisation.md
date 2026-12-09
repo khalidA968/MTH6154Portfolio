@@ -15,7 +15,7 @@ Hedging: entering into transactions to manage risk
 
 
 
-Let $V(r)$ be the Present Value of a cash flow at interest rate r
+Let $V(r)$ be the Present Value of a cash flow at interest rate $r$
 
 Given $V(r) > 0$
 
@@ -38,7 +38,7 @@ $\tau = \frac{w_{1}t_{1} + w_{2}t_{2} + .... + w_{m}t_{m}}{t_{1} + t_{2} + .... 
 
 Proposition:
 
-There exists a constant $c_{0} \text{ s.t. } \nu = c_{0}\tau$
+There exists a constant   $c_{0} \text{ s.t. } \nu = c_{0}\tau$
 
 If interest rate is continuously compounded then $c_{0} = 1$ and $\nu = \tau$
 
