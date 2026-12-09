@@ -38,7 +38,7 @@ $\tau = \frac{w_{1}t_{1} + w_{2}t_{2} + .... + w_{m}t_{m}}{t_{1} + t_{2} + .... 
 
 Proposition:
 
-There exists a constant $c_{0} \text{s.t.} \nu = c_{0}\tau$
+There exists a constant $c_{0} \text{ s.t. } \nu = c_{0}\tau$
 
 If interest rate is continuously compounded then $c_{0} = 1$ and $\nu = \tau$
 
@@ -66,7 +66,7 @@ $1)$ First Order Immune:
 
 The cash-flow is zero order immune AND the effective durations of the asset and liability cash-flows are equal:
 
-$\nu_{A} = \nu{L}$ which is equivalent to $\tau_{A} = \tau{L}$
+$\nu_{A} = \nu{L}$ which is equivalent to $\tau_{A} = \tau_{L}$
 
 $1)$ Convexity: 
 
