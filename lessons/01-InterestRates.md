@@ -8,19 +8,19 @@
 
 Let P = Principle, r = nominal interest rate, and n = the number of times the principle is compounded per year
 
-Interest Rate Formula: $P_{final} = P(1 + \frac{r}/{n})^n$
+Interest Rate Formula: $P_{\text{final}} = P(1 + \frac{r}/{n})^n$
 
-However comparing interest rates is difficult when things are compounding at different rates, so we use effective interest rate $r_{eff}$ instead.
+However comparing interest rates is difficult when things are compounding at different rates, so we use effective interest rate $r_{\text{eff}}$ instead.
 
-$r_{eff}$ = the equivalent interest rate if the Principle was compounded annually instead = $\frac{P_{final} -P}{P} = (1+\frac{r}{n})^n - 1$
+$r_{\text{eff}}$ = the equivalent interest rate if the Principle was compounded annually instead = $\frac{P_{final} -P}{P} = (1+(\frac{r}{n}))^n - 1$
 
 If it is compounded continuously:
 
-$r_{eff} = e^r - 1$ as $lim_{n}^{\infty} P(1+\frac{r}{n})^n ~ Pe^r$
+$r_{\text{eff}} = e^r - 1$ as $lim_{n}^{\infty} P(1+\frac{r}{n})^n ~ Pe^r$
 
 **Inflation**
 
-$r_{adjusted for inflation}= \frac{r-r_{inf}}{1+r}$
+$r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r}$
 
 **Variable Interest Rate**
 
