@@ -51,7 +51,7 @@ $V_{T} = D(T)$
 
 It is the IRR of the bond and the unique solution to the equation:
 
-$P_{0} = \sum_{i=1}^{n} \frac{c_{i}}{(1+r_{i})^{t_{i}}} +   \frac{RP}{(1+r)^{T}}$
+$P_{0} =\frac{RP}{(1+r)^{T}} + \sum_{i=1}^{n} \frac{c_{i}}{(1+r_{i})^{t_{i}}}$
 
 
 **Interest Rates**
