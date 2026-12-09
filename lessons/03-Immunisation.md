@@ -4,14 +4,32 @@
 
 ## Summary
 
-In your own words, the main ideas of the lesson. Short sentences are fine.
+Immunisation: structuring assets so that r changes as little as possible
 
-Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
-as $A = P(1+i)^n$, and a displayed formula uses double dollars:
+Risk Management: manipulating cash flows to minimise exposure to market fluctuations
 
-$$
-\left(1+\frac{i^{(m)}}{m}\right)^m = 1+i
-$$
+Hedging: entering into transactions to manage risk
+
+Let $V(r)$ be the Present Value of a cash flow at interest rate r
+
+Given $V(r) > 0$
+
+$1)$  Effective Duration: 
+
+$\nu = \frac{-V'(r)}{V(r)}$
+
+This is nice comparison measure as it is unitless, and since $V(r)$ is decreasing in $r$, \nu is normally positive.
+
+$2)$ Duration of a Cash-flow stream:
+
+
+
+
+
+
+
+
+
 
 ## My example
 
