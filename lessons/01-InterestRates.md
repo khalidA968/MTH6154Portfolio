@@ -28,7 +28,7 @@ Variable interest rates always assume a continuously compounded r.
 
 $r(t)$ = interest rate at time t
 
-$r(t) = \frac{P'(t)}{P(t)} = \frac{\delta \text{principle function at timet}}{\text{principle function at time t}}$
+$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta \text{principle function at time t}}{\text{principle function at time t}}$
 
 $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
