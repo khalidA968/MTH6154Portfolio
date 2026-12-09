@@ -4,6 +4,80 @@
 
 ## Summary
 
+**Key Definitions**
+
+Bond: a loan you buy that pays fixed coupons and a lump sum at the maturation date
+
+Bond value: the sum of the present value of each payment not including the issue price
+
+fair price of a bond: The price where no one can make risk-free money for free (according to the no arbitrage principle)
+
+issue price: the amount paid for the bond
+
+face value: also called the principal. This determines the redemption payment and the value of each coupon
+
+Coupon rate: an annualised percentage of the face value   coupon = coupon rate x face value / coupon frequency
+
+redemption value: value of lump sum added on top of the last coupon. Normally expressed as a fraction of the face value.
+
+if R =  1 then a coupon is redeemable at par
+if R >  1 then a coupon is redeemable above par
+if R <  1 then a coupon is redeemable below par
+
+
+**Abitrage**
+
+Arbitrage is an investment that guarantees a risk-free profit:
+
+In an ideal frictionless and costless market, constant buying and selling will close all arbitrage opportunities that open up
+
+
+**Law of one price**
+
+Theorem:
+
+Under the no arbitrage principle, if two financial instruments have the same cash-flow streams, they have the same current price. The current price of a fixed cash-flow steam is equal to the present value of this cash-flow stream.
+
+Corollary:
+
+No arbitrage price of a bond is equal to its present value.
+
+From this Theorem and Corollary we can express the price of any bond as a the price of a series of unit zero coupon bonds (bonds that pay 1 unit of cash at time T of expiry). 
+
+$V_{T} = D(T)$
+
+
+**Bond Yield**
+
+It is the IRR of the bond and the unique solution to the equation:
+
+$P_{0} = \sum_{i=1}^{n} \frac{c_{i}}{(1+r_{i})^{t_{i}}} + \frac{RP{(1+r)^{T}}$
+
+
+**Interest Rates**
+
+\textbf{Spot Rates} are the  "effective rates" of term dependent interest rates
+
+$(1+s_{T})^T = (1+r_{T})T$
+
+solving for $s_{T}$ will result in the spot rate curve
+
+
+\textbf{Forward Rate Agreement (FRA)}
+
+A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees to place the principle in a loan/deposit with an $r_{\text{eff}}$ of $f$ for the full duration.
+
+A principle $P$ at time $n_{1}$ will be worth $P(1+f)^(n_{2} - n_{1})$ at time $n_{2}$.
+
+After signing the agreement the party must deposit the money and $f$ is determined using today's spot rate:
+
+$(1+f)^(n_{2} - n_{1})$ at time $n_{2} = \frac{(1+s_{n2})^{n_{2}}}{(1+s_{n1})^{n_{1}}}
+
+
+
+
+
+
 
 
 
