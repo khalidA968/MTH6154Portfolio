@@ -8,7 +8,7 @@ Cash-flow stream: series of payments with an amount and the time it was recieved
 
 Present Value (PV): Used to compare cash-flow streams by comparing the cumulative current value of each of their payments while accounting for interest
 
-$PV(a) = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{i}}$
+Net Present Value = $NPV(a) = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{i}}$
 
 For an infninite cash stream, also known as a perpetual, it is:
 
@@ -29,7 +29,7 @@ $D(T) = \frac{1}{(1+r_{\text{eff}})^T}$
 
 Therefore:
 
-$PV = \sum_{i=1}^{n} D(t_{i})a_{i} $
+$NPV = \sum_{i=1}^{n} D(t_{i})a_{i} $
 
 Examples of D(T) at different compounding frequencies:
 
