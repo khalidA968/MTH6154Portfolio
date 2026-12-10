@@ -6,9 +6,6 @@
 
 Immunisation: structuring assets so that r changes as little as possible
 
-Risk Management: manipulating cash flows to minimise exposure to market fluctuations
-
-Hedging: entering into transactions to manage risk
 
 
 **First Order Properties**
