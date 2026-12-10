@@ -66,17 +66,17 @@ Theorem: If $P > 0 , a_{i}, t_{i} > 0$ Then the equation above always have a uni
 
 After solving for r. if $r > r_{\text{eff (market)}}$ Then the investment is a good one
 
+**Market Risk**
 
+Risk Management: manipulating cash flows to minimise exposure to market fluctuations
 
+Hedging: entering into transactions to manage risk
 
+Reputational Risk: events that affect the image and standing of a company/investment
 
+Credit Risk: Bankruptcy and liquidity issues that can result in the failure of a company/investment
 
-
-
-
-
-
-
+Settlement Risk: counterparties that fail to go through with their end of an agreement.
 
 
 
