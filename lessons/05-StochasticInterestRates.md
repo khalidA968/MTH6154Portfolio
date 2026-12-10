@@ -5,47 +5,27 @@
 
 ## Summary
 
-**Interest Rate**
 
-Let P = Principle, r = nominal interest rate, and n = the number of times the principle is compounded per year
 
-Interest Rate Formula: $P_{\text{final}} = P(1 + \frac{r}{n})^n$
+**Interest Rates**
 
-However comparing interest rates is difficult when things are compounding at different rates, so we use effective interest rate $r_{\text{eff}}$ instead.
+$\textbf{Spot Rates}$ are the  "effective rates" of term dependent interest rates
 
-$r_{\text{eff}}$ = the equivalent interest rate if the Principle was compounded annually instead = $\frac{P_{final} -P}{P} = (1+\frac{r}{n})^n - 1$
+$(1+s_{T})^T = (1+r_{T})T$
 
-If it is compounded continuously:
+solving for $s_{T}$ will result in the spot rate curve
 
-$r_{\text{eff}} = e^r - 1 \text{ as } lim_{n}^{\infty} P(1+\frac{r}{n})^n \approx Pe^r$
 
-**Inflation**
+$\textbf{Forward Rate Agreement (FRA)}$
 
-$r_{inf}  = \text{inflation rate}$
+A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees to place the principle in a loan/deposit with an $r_{\text{eff}}$ of $f$ for the full duration.
 
-$r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r}$
+A principle $P$ at time $n_{1}$ will be worth $P(1+f)^{n_{2} - n_{1}}$ at time $n_{2}$.
 
-**Variable Interest Rate**
+After signing the agreement the party must deposit the money and $f$ is determined using today's spot rate:
 
-Variable interest rates always assume a continuously compounded r.
+$(1+f_{n_{1},n_{2}})^{n_{2} - n_{1}} = \frac{(1+s_{n_{2}})^{n_{2}}}    {(1+s_{n_{1}})^{n_{1}}}$
 
-$r(t)$ = interest rate at time t
-
-$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta text{ principle function at time t}}{\text{principle function at time t}}$
-
-$P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
-
-**Yield Curve**
-
-$\bar{r}(t)$ = average rate of interest over the interval 0 to t
-
-$\bar{r}(t) = \frac{1}{t}\int_{0}^{t} r(u)d(u)$
-
-Using this, we can rewrite the $P(t)$ and $r_{\text{eff}}$ formulas as:
-
-$P(t) = P(0)e^{\bar{r}(t)t}$
-
-$r_{eff}(T) = e^{\bar{r}(T)} - 1$
 
 
 
