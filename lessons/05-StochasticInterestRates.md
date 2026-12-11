@@ -31,27 +31,75 @@ $(1+f_{n_{1},n_{2}})^{n_{2} - n_{1}} = \frac{(1+s_{n_{2}})^{n_{2}}}    {(1+s_{n_
 
 **Continuously Compounded Rates**
 
+Consider future time $t$, let $R(t, t + \Delta T)$ be the continuously compounded rate for deposit valid at time t and maturing at time t + $\Delta T$
+
+An investment $P$ would then grow to $Pe^{R(t,t + \Delta T)\Delta T}$
+
+We can model this using a normal random variable $R(t, t + \Delta T) ~ N(\mu,\sigma^{2})$
+
+$\mu =$ expected interest rate
+
+$\sigma =$ standard deviation of the interest rate
 
 
+**Lognormal Distribution**
+
+A lognormal random variable is the exponential of a normal random variable:
+
+$X ~ \text{Lognormal}(\mu,\sigma^{2})  = e^{Y} \text{where} Y ~ N(\mu,\sigma^{2})
+
+It is always positive and is used to model stock prices and interest rates
+
+Note:$ E(X) \neq e^{E(Y)} $
+
+Proposition 1:
+
+if X is $\text{Lognormal}(\mu,\sigma^{2}) then:
+
+$E(X) = e^(\mu + \frac{\sigma^{2}}{2})$
 
 
+Proposition :
 
 
+$\text{Var}(X) = e^{2\mu + \sigma^{2}} (e^{\sigma^2}-1)$
 
 
+Proposition:
+
+if $X_{1} ~ \text{Lognormal}(\mu_{1},\sigma^{2}_{1}) ,......,X_{n} ~ \text{Lognormal}(\mu_{n},\sigma^{2}_{n})$ are independent then:
+
+$$X_{1}....X_{n} ~ \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+......\sigma^{2}_{n})$
 
 
+**Rolling deposits**
+
+Assumptions:
+
+$1) Continuously compounded interest rate between $i$ and $i+1$ denoted $R(i,i+1)$
+
+$2) $R(1,2),.....,R(n-1,n)$ are normal
+
+$3) $R(1,2),.....,R(n-1,n)$ are independent (unrealistic as interest rates tend to affect one another)
+
+$4) $R(1,2),.....,R(n-1,n)$ are identically distributed (unrealistic as the greater uncertainty in a later date's rate will affect the distribution)
 
 
+$R(0,1) is the rate set by the banks for a 1 year deposit and so is a number not a R.V. The rest $R_{2},......,R_{n}$ are iid random variables $N ~ (\mu,\sigma^{2})$
 
 
+Proposition:
+
+Cash deposited at time $n$ is equal to:
+
+$P_{n} = Pe^{R_{1}}(e^{R_{2} + R_{3} + ....... + R_{n}})
 
 
+Furthermore, the latter half of the equation follows a lognormal distribution:
 
+$(e^{R_{2} + R_{3} + ....... + R_{n}}) ~ \text{Lognormal}((n-1)\mu,(n-1)\sigma^{2})$
 
-
-
-
+This equation excluding the $\sigma$ term can be used as a measure for the expected value of a deposit as $\mu$ is expected interest rate.
 
 
 
