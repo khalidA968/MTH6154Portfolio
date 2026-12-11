@@ -79,6 +79,12 @@ You place a deposit of in a year’s time for one year. Find how much money you 
 **Solution:**
 
 
+$1_{a}$
+
+
+
+
+$1_{b}$
 
 
 
@@ -99,7 +105,21 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
 **Solution:**
 
+$2_{a}$
 
+
+
+
+$2_{b}$
+
+
+
+
+$2_{c}$
+
+
+
+$2_{d}$
 
 
 
