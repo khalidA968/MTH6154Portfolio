@@ -95,6 +95,7 @@ Cash deposited at time $n$ is equal to:
 
 $P_{n} = Pe^{R_{1}}(e^{R_{2} + R_{3} + ....... + R_{n}})$
 
+Note: $R(1)$ is separated as it is known at time 0
 
 Furthermore, the latter half of the equation follows a lognormal distribution:
 
