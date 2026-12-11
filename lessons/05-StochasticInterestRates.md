@@ -67,9 +67,7 @@ $\text{Var}(X) = e^{2\mu + \sigma^{2}} (e^{\sigma^2}-1)$
 
 Proposition 3:
 
-if $X_{1} \sim \text{Lognormal}(\mu_{1},\sigma^{2}_{1})  \cdots$
-
-$X_{n} \sim \text{Lognormal}(\mu_{n},\sigma^{2}_{n})$ are independent then:
+if $$X_{1} \sim \text{Lognormal}(\mu_{1},\sigma^{2}_{1})  \cdots X_{n} \sim \text{Lognormal}(\mu_{n},\sigma^{2}_{n})$$ are independent then:
 
 $X_{1}....X_{n} \sim \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+......\sigma^{2}_{n})$
 
