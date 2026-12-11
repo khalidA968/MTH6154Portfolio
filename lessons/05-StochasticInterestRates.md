@@ -56,7 +56,7 @@ Proposition 1:
 
 if X is $\text{Lognormal}(\mu,\sigma^{2})$ then:
 
-$E(X) = e^(\mu + \frac{\sigma^{2}}{2})$
+$E(X) = e^{\mu + \frac{\sigma^{2}}{2}}$
 
 
 Proposition 2 :
