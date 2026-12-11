@@ -142,14 +142,14 @@ Put-call parity:
 
 P(K,T) and C(K,T) = price of put and call european options, K = strike price, $S^{0}$ = current share price, and T = maturity date
 
-$C(K,T) - P(K,T) = S(0) - D(T)K$
+$C(K,T) - P(K,T) = S^{0} - D(T)K$
 
 since it is continuously compounded
 
 $D(T) = e^{-rT}$
 
 Therefore:
-$C - P = S(0) - Ke^{-rT}$
+$C - P = S^{0} - Ke^{-rT}$
 
 
 ## Spreadsheet
