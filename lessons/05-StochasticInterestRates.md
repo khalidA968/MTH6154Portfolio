@@ -78,49 +78,12 @@ You place a deposit of in a year’s time for one year. Find how much money you 
 
 **Solution:**
 
-$1a_{i})$    $700(1.03)^3 = 765$
-
-$1a_{ii})$   $700(1 + \frac{0.03}{12})^{36} = 766$
-
-$1a_{iii})$  $700(1+\frac{0.03}{2})^6 = 765$
-
-$1a_{iv})$    $700e^{0.09} = 766$
 
 
 
-$1b_{i})$   3%
-
-$1b_{ii})$    $(1 + \frac{0.03}{12})^{12} - 1 = 0.0304 = 3.04%$
-
-$1b_{iii})$    $(1 + \frac{0.03}{2})^2 - 1 = 0.0302 = 3.02%$
-
-$1b_{iv})$    $e^{0.03} -1 = 0.0305 = 3.05%$
 
 
-
-$1c_{i})$    $\frac{0.03 - 0.02}{1 + 0.02} = 0.0098 = 0.98%$
-
-$1c_{ii})$    $\frac{0.0304- 0.02}{1 + 0.02} = 0.0102 = 1.02%$
-
-$1c_{iii})$    1%
-
-$1c_{iv})$    1.03%
-
-
-
-$1d)$     $700(1.0302)^{t} = 1000$
-
-$(1.0302)^{t} = \frac{10}{7}$
-
-$tln(1.0302) = ln(\frac{10}{7})$
-
-$t = \frac{ln(\frac{10}{7})}{ln(1.0302)}$
-
-t = 11.99 years ~ 12 years
-
-
-
-**Question 3:**
+**Question 2:**
 
 Take the same random interest rate as in Exercise 1,
 and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor .
@@ -136,14 +99,12 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
 **Solution:**
 
-$3a)$ $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
 
 
 
-$3b)$ Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+[01-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx): what it
 does, which cells to change and what to look at.
