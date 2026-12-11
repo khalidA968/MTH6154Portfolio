@@ -94,7 +94,7 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
  (c)   Find $e^{E(R)}$, the expected growth factor.
 
- (d)  Should $E(e^R) $not be the same as $e^{E(R)}$?
+ (d)  Should $E(e^R)$ $not be the same as $e^{E(R)}$?
   
 
 **Solution:**
