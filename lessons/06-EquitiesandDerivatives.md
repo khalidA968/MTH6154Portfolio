@@ -92,9 +92,11 @@ Explain briefly what is meant by:
 
 **Solution:**
 
+$1_{a})$ A forward contract is a promise to buy/sell an asset at a future date $n_{2}$ having agreed upon a price $f_{n_{1},n_{2}}$ at an earlier time n_{1}
 
+$1_{b})$
 
-
+$1_{c})$
 
 
 
