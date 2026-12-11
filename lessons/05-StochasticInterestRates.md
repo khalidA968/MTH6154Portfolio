@@ -46,7 +46,7 @@ $\sigma =$ standard deviation of the interest rate
 
 A lognormal random variable is the exponential of a normal random variable:
 
-$X ~ \text{Lognormal}(\mu,\sigma^{2})  = e^{Y} \text{where} Y ~ N(\mu,\sigma^{2})
+$X ~ \text{Lognormal}(\mu,\sigma^{2})  = e^{Y} \text{where} Y ~ N(\mu,\sigma^{2})$
 
 It is always positive and is used to model stock prices and interest rates
 
