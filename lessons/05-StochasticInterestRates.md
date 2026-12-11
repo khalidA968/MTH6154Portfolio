@@ -22,7 +22,7 @@ A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees
 
 A principle $P$ at time $n_{1}$ will be worth $P(1+f)^{n_{2} - n_{1}}$ at time $n_{2}$.
 
-After signing the agreement the party must deposit the money and $f$ is determined using today's spot rate:
+After signing the agreement the party must deposit the money and fair $f$ is determined using today's spot rate:
 
 $(1+f_{n_{1},n_{2}})^{n_{2} - n_{1}} = \frac{(1+s_{n_{2}})^{n_{2}}}    {(1+s_{n_{1}})^{n_{1}}}$
 
