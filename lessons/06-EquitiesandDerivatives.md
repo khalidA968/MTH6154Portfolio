@@ -76,7 +76,7 @@ Insert profit graph
 
 Notation:
 
-$(S_{T} - K)^{+}$ = (S_{T} - K) if it is positive and 0 otherwise.
+$(S_{T} - K)^{+} = (S_{T} - K)$ if it is positive and 0 otherwise.
 
 
 **Put-Call Parity**
@@ -96,7 +96,7 @@ Theorem:
 
 It is never optimal to early exercise an american call option
 
-As a result of this $P(\text{American Call Option}) = P(\text{European Call Option})
+As a result of this $P(\text{American Call Option}) = P(\text{European Call Option})$
 
 ## My example
 
