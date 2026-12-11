@@ -90,11 +90,11 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
  (a)   Find the expected rate $E(R)$
 
- (b)   Find $e^E(R)$, the growth factor of your deposit using the expected rate.
+ (b)   Find $e^{E(R)}$, the growth factor of your deposit using the expected rate.
 
- (c)   Find $e^E(R)$, the expected growth factor.
+ (c)   Find $e^{E(R)}$, the expected growth factor.
 
- (d)  Should $E(e^R) $not be the same as $e^E(R)$?
+ (d)  Should $E(e^R) $not be the same as $e^{E(R)}$?
   
 
 **Solution:**
