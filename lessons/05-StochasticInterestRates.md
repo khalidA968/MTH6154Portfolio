@@ -50,11 +50,11 @@ $X ~ \text{Lognormal}(\mu,\sigma^{2})  = e^{Y} \text{where} Y ~ N(\mu,\sigma^{2}
 
 It is always positive and is used to model stock prices and interest rates
 
-Note:$ E(X) \neq e^{E(Y)} $
+Note: $E(X) \neq e^{E(Y)} $
 
 Proposition 1:
 
-if X is $\text{Lognormal}(\mu,\sigma^{2}) then:
+if X is $\text{Lognormal}(\mu,\sigma^{2})$ then:
 
 $E(X) = e^(\mu + \frac{\sigma^{2}}{2})$
 
