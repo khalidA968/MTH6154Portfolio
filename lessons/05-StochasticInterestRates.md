@@ -69,6 +69,8 @@ notes), worked step by step.
 
 The interest rate applicable in one year’s time for a one year deposit is modelled by the random variable
 
+R  = 3% with probability 0.3 , 3.5% with probability 0.7
+
 You place a deposit of in a year’s time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
 
  (a)   is the continuously compounded rate, so that cash grows by a factor of $e^R$
@@ -81,12 +83,15 @@ You place a deposit of in a year’s time for one year. Find how much money you 
 
 $1_{a}$
 
-
-
+$E(Pe^{R}) = Pe^{0.03}(0.3) + Pe^{0.035}(0.7) = 0.3091P + 0.7249P = 1.03407P$
 
 $1_{b}$
 
+(1+R) = 1.03 with probability 0.3, 1.035 with probability 0.7
 
+P(1+R) = 1.03P with probability 0.3, 1.035P with probability 0.7
+
+$E(P(1+R) = 1.03P(0.3) + 1.035P(0.7) = 1.0335P$
 
 
 **Question 2:**
@@ -107,21 +112,21 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
 $2_{a}$
 
-
+$E(R) = 0.03 * 0.3 + 0.035*0.7 = 0.035 = 3.35%$
 
 
 $2_{b}$
 
-
+$e^{E(R)} = e^{0.0335} = 1.03406744$
 
 
 $2_{c}$
 
-
+E(e^{R}) = 0.3e^{0.03} + 0.7e^{0.035} = 1.034070
 
 $2_{d}$
 
-
+No because e is not a linear function.
 
 
 ## Spreadsheet
