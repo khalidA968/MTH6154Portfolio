@@ -7,7 +7,7 @@
 
 
 
-**Interest Rates**
+**Spot Rates**
 
 $\textbf{Spot Rates}$ are the  "effective rates" of term dependent interest rates
 
@@ -16,7 +16,8 @@ $(1+s_{T})^T = (1+r_{T})T$
 solving for $s_{T}$ will result in the spot rate curve
 
 
-$\textbf{Forward Rate Agreement (FRA)}$
+
+**Forward Rate Agreement (FRA)}**
 
 A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees to place the principle in a loan/deposit with an $r_{\text{eff}}$ of $f$ for the full duration.
 
@@ -25,6 +26,10 @@ A principle $P$ at time $n_{1}$ will be worth $P(1+f)^{n_{2} - n_{1}}$ at time $
 After signing the agreement the party must deposit the money and fair $f$ is determined using today's spot rate:
 
 $(1+f_{n_{1},n_{2}})^{n_{2} - n_{1}} = \frac{(1+s_{n_{2}})^{n_{2}}}    {(1+s_{n_{1}})^{n_{1}}}$
+
+
+
+**Continuously Compounded Rates**
 
 
 
@@ -62,23 +67,13 @@ notes), worked step by step.
 
 **Question 1:**
 
-Suppose you put £700 in a bank account with nominal interest rate 3%.
+The interest rate applicable in one year’s time for a one year deposit is modelled by the random variable
 
-  How much money will be in the bank account three years from now if the interest is:
+You place a deposit of in a year’s time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
 
-  (i) Compounded annually?
+ (a)   is the continuously compounded rate, so that cash grows by a factor of $e^R$
 
-  (ii) Compounded monthly?
-
-  (iii) Compounded semi-annually?
-
-  (iv) Compounded continuously?
-
-  Find the effective interest rates **$r_{eff}$** for each case (i)–(iv) from part (a).
-
-  Suppose the inflation rate is **$r_{inf}$** = 2%. Calculate the ‘inflation adjusted interest rate’ for each case (i)–(iv) from part (a).
-
-  Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1000?
+ (b)   is the effective (spot) rate, so that cash grows by a factor of $(1+R)$
   
 
 **Solution:**
@@ -127,11 +122,16 @@ t = 11.99 years ~ 12 years
 
 **Question 3:**
 
-Suppose **$P$** is deposited in a bank account with interest continuously compounded at rate $r(t)$. Write down an expression, in terms of $r(t)$, for:
+Take the same random interest rate as in Exercise 1,
+and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor .
 
-  (a) The yield curve $\bar{t}(t)$.
+ (a)   Find the expected rate $E(R)$
 
-  (b) The bank balance at time.
+ (b)   Find $e^E(R)$, the growth factor of your deposit using the expected rate.
+
+ (c)   Find $e^E(R)$, the expected growth factor.
+
+ (d)  Should $E(e^R) $not be the same as $e^E(R)$?
   
 
 **Solution:**
