@@ -46,7 +46,7 @@ $\sigma =$ standard deviation of the interest rate
 
 A lognormal random variable is the exponential of a normal random variable:
 
-$X \sim \text{Lognormal}(\mu,\sigma^{2})  = e^{Y} \text{ where } Y ~ N(\mu,\sigma^{2})$
+$X \sim \text{Lognormal}(\mu,\sigma^{2})  = e^{Y} \text{ where } Y \sim N(\mu,\sigma^{2})$
 
 It is always positive and is used to model stock prices and interest rates
 
@@ -59,17 +59,17 @@ if X is $\text{Lognormal}(\mu,\sigma^{2})$ then:
 $E(X) = e^(\mu + \frac{\sigma^{2}}{2})$
 
 
-Proposition :
+Proposition 2 :
 
 
 $\text{Var}(X) = e^{2\mu + \sigma^{2}} (e^{\sigma^2}-1)$
 
 
-Proposition:
+Proposition 3:
 
-if $X_{1} ~ \text{Lognormal}(\mu_{1},\sigma^{2}_{1}) ,......,X_{n} ~ \text{Lognormal}(\mu_{n},\sigma^{2}_{n})$ are independent then:
+if $ X_{1} \sim \text{Lognormal}(\mu_{1},\sigma^{2}_{1}) ,......,X_{n} \sim \text{Lognormal}(\mu_{n},\sigma^{2}_{n}))$ are independent then:
 
-$$X_{1}....X_{n} ~ \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+......\sigma^{2}_{n})$
+$X_{1}....X_{n} \sim \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+......\sigma^{2}_{n})$
 
 
 **Rolling deposits**
@@ -85,7 +85,7 @@ $3) $R(1,2),.....,R(n-1,n)$ are independent (unrealistic as interest rates tend 
 $4) $R(1,2),.....,R(n-1,n)$ are identically distributed (unrealistic as the greater uncertainty in a later date's rate will affect the distribution)
 
 
-$R(0,1) is the rate set by the banks for a 1 year deposit and so is a number not a R.V. The rest $R_{2},......,R_{n}$ are iid random variables $N ~ (\mu,\sigma^{2})$
+$R(0,1) is the rate set by the banks for a 1 year deposit and so is a number not a R.V. The rest $R_{2},......,R_{n}$ are iid random variables $N \sim (\mu,\sigma^{2})$
 
 
 Proposition:
@@ -97,7 +97,7 @@ $P_{n} = Pe^{R_{1}}(e^{R_{2} + R_{3} + ....... + R_{n}})
 
 Furthermore, the latter half of the equation follows a lognormal distribution:
 
-$(e^{R_{2} + R_{3} + ....... + R_{n}}) ~ \text{Lognormal}((n-1)\mu,(n-1)\sigma^{2})$
+$(e^{R_{2} + R_{3} + ....... + R_{n}}) \sim \text{Lognormal}((n-1)\mu,(n-1)\sigma^{2})$
 
 This equation excluding the $\sigma$ term can be used as a measure for the expected value of a deposit as $\mu$ is expected interest rate.
 
