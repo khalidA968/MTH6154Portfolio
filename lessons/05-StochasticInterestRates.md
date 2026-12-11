@@ -69,9 +69,7 @@ Proposition 3:
 
 if
 
-$X_{1} \sim \text{Lognormal}(\mu_{1},\sigma^{2}_{1})$  
-
-,..., 
+$X_{1} \sim \text{Lognormal}(\mu_{1},\sigma^{2}_{1})  \ldots $
 
 $X_{n} \sim \text{Lognormal}(\mu_{n},\sigma^{2}_{n})$ are independent then:
 
