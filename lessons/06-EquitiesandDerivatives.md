@@ -94,9 +94,9 @@ Explain briefly what is meant by:
 
 $1_{a})$ A forward contract is a promise to buy/sell an asset at a future date $n_{2}$ having agreed upon a price $f_{n_{1},n_{2}}$ at an earlier time n_{1}
 
-$1_{b})$
+$1_{b})$ A European call option is an option that gives the owner the right to buy an asset at the strike price and allows them to buy it on the expiry date
 
-$1_{c})$
+$1_{c})$ A American put option is an option that gives the owner the right to sell an asset at the strike price and allows them to sell it at any time up to and including the expiry date
 
 
 
@@ -107,8 +107,18 @@ Write down an expression of ‘put-call parity’ if interest is continuously-co
 
 **Solution:**
 
+Put-call parity: 
 
+P and C = price of put and call european options, K = strike price, S(0) = current share price
 
+$C - P = S(0) - D(T)K$
+
+since it is continuously compounded
+
+$D(T) = e^{-rT}$
+
+Therefore:
+$C - P = S(0) - Ke^{-rT}$
 
 
 ## Spreadsheet
