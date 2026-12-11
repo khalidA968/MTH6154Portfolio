@@ -93,7 +93,7 @@ Proposition:
 
 Cash deposited at time $n$ is equal to:
 
-$`P_{n} = Pe^{R_{1}}(e^{R_{2} + R_{3} + ....... + R_{n}}`)
+$P_{n} = Pe^{R_{1}}(e^{R_{2} + R_{3} + ....... + R_{n}})$
 
 
 Furthermore, the latter half of the equation follows a lognormal distribution:
