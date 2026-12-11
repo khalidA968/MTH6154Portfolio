@@ -4,72 +4,99 @@
 
 ## Summary
 
-**Interest Rate**
+**Forward Contract**
 
-Let P = Principle, r = nominal interest rate, and n = the number of times the principle is compounded per year
+A Forward contract with maturity T and forward price (agreed upon future price) K is a contract whereby:
 
-Interest Rate Formula: $P_{\text{final}} = P(1 + \frac{r}{n})^n$
+Party A commits to selling N shares at K per share to party B
 
-However comparing interest rates is difficult when things are compounding at different rates, so we use effective interest rate $r_{\text{eff}}$ instead.
+Party B commites to buying N shares at K per share from part A
 
-$r_{\text{eff}}$ = the equivalent interest rate if the Principle was compounded annually instead = $\frac{P_{final} -P}{P} = (1+\frac{r}{n})^n - 1$
+Note: sometimes selling N shares is written as buying -N shares
 
-If it is compounded continuously:
-
-$r_{\text{eff}} = e^r - 1 \text{ as } lim_{n}^{\infty} P(1+\frac{r}{n})^n \approx Pe^r$
-
-**Inflation**
-
-$r_{inf}  = \text{inflation rate}$
-
-$r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r}$
-
-**Variable Interest Rate**
-
-Variable interest rates always assume a continuously compounded r.
-
-$r(t)$ = interest rate at time t
-
-$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta text{ principle function at time t}}{\text{principle function at time t}}$
-
-$P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
-
-**Yield Curve**
-
-$\bar{r}(t)$ = average rate of interest over the interval 0 to t
-
-$\bar{r}(t) = \frac{1}{t}\int_{0}^{t} r(u)d(u)$
-
-Using this, we can rewrite the $P(t)$ and $r_{\text{eff}}$ formulas as:
-
-$P(t) = P(0)e^{\bar{r}(t)t}$
-
-$r_{eff}(T) = e^{\bar{r}(T)} - 1$
+**Futures vs Forwards**
 
 
+Futures are freely traded in an exchange with certain standardised dates rather than being strictly between two parties with over the counter (OTC) contracts.
 
 
+**Fair Forward Price**
+
+With $S_{0}$ being the current price of a stock and D(T) being the discount factor to time T. Then the fair forward price is defined as:
+
+$F_{T} = \frac{S_{0}}{D(T)}$
 
 
+Theorem:
+
+A bank can enter a forward contract to buy N shares for K without any risk if the fair forward price $F_{T}$ = K
 
 
+**Payoffs of a forward**
+
+In the perspective of someone buying, the forward has value if the current price $S_{T} > K$. This is because they save $S_{T} - K$ by having the forward. Therefore:
+
+Payoff($S_{0}$) = $N(S_{T} - K)$
+
+Insert profit graph
 
 
+The reverse is true for the counterpart selling, the forward has value if the current price $S_{T} < K$. This is because they gain $K- S_{T}$ by having the forward and forcing a sale at a higher price than market. Therefore
 
 
+Payoff($S_{0}$) = $N(K- S_{T})$
+
+Insert profit graph
 
 
+**Options**
+
+An option differs from a forward contract in that it gives the right to buy/sell an asset at a given date, not the obligation to do so
+
+This means that a part can action an option only if it benefits them and throw it away otherwise
+
+A call option is an option that gives the right to buy the asset at strike price K, at a maturity date T
+
+A pull option is an option that gives the right to buy the asset at strike price K, at a maturity date T
+
+In the perspective of someone with a call option:
+
+If $S_{T} > K$ the option is used to save $S_{T} - K$
+
+If $S_{T} < K$$ the option is not used and the person will buy at the market price instead.
+
+Insert profit graph
+
+In the perspective of someone with a pull option:
+
+Under similar logic as stated earlier their profic graph looks like:
+
+Insert profit graph
 
 
+Notation:
+
+$(S_{T} - K)^{+}$ = (S_{T} - K) if it is positive and 0 otherwise.
 
 
+**Put-Call Parity**
+
+Let C(K,T) be the price of a european call option  that has a strike price K and maturity T, and let P(K,T) be the price of a european pull option under the same conditions.
+
+$C(K,T) - P(K,T) = S_{0} - D(T)K$
 
 
+**American and European options**
 
+A European option is an option that can only be exercised on the expiry date
 
+An American option is an option that can be exercised on or before the expiry date
 
+Theorem:
 
+It is never optimal to early exercise an american call option
 
+As a result of this $P(\text{American Call Option}) = P(\text{European Call Option})
 
 ## My example
 
@@ -92,7 +119,11 @@ Explain briefly what is meant by:
 
 **Solution:**
 
-$1_{a})$ A forward contract is a 
+$1_{a})$ A forward contract is a contract with maturity T and forward price K between two paties where:
+
+Party A commits to buying N shares at K per share from party B
+
+Party B commits to selling N shares at K per share to party A
 
 $1_{b})$ A European call option is an option that gives the owner the right to buy an asset at the strike price and allows them to buy it on the expiry date
 
@@ -109,9 +140,9 @@ Write down an expression of ‘put-call parity’ if interest is continuously-co
 
 Put-call parity: 
 
-P and C = price of put and call european options, K = strike price, S(0) = current share price
+P(K,T) and C(K,T) = price of put and call european options, K = strike price, $S^{0}$ = current share price, and T = maturity date
 
-$C - P = S(0) - D(T)K$
+$C(K,T) - P(K,T) = S(0) - D(T)K$
 
 since it is continuously compounded
 
