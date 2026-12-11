@@ -67,7 +67,9 @@ $\text{Var}(X) = e^{2\mu + \sigma^{2}} (e^{\sigma^2}-1)$
 
 Proposition 3:
 
-if $ X_{1} \sim \text{Lognormal}(\mu_{1},\sigma^{2}_{1})$  
+if
+
+$X_{1} \sim \text{Lognormal}(\mu_{1},\sigma^{2}_{1})$  
 
 ,..., 
 
