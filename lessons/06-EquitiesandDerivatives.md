@@ -105,8 +105,32 @@ As a result of this $P(\text{American Call Option}) = P(\text{European Call Opti
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+Suppose you bought a call option at strike price K = £50 per share for 20 shares. What would be the payoff if the share price at maturation was:
+
+-$(i) S_{T} = 80$
+-$(ii) S_{T} = 20$
+
+### Solution
+
+$(i)$ Since the share price is greater than the strike price, the buyer is happy because they can buy their shares at a cheaper price than the market through their call option.
+
+The amount saved would be equal to:
+
+$N(S_{T}-K) = 20(80-40) = 20(40) = 800$
+
+Thus they would save £800 by using their call option
+
+$(i)$ In this scenario the share price is lower than the strike price. This means it would be cheaper to buy directly from the market than buying using the call option. However as it is an option not a forward, the buyer has the right but not the obligation to buy the shares. Thus the buyer would throw their option away and buy directly from the market
+
+This means they would profit 0 from having the option
+
+
+
+
+
+
+
+
 
 ## Solved exercises
 
