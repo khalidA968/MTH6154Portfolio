@@ -93,7 +93,7 @@ Then we divide through by 1000 and log both sides:
 
 $ln(10) = ln((1 + \frac{0.055}{1})^{T})$
 
-Then we pull out the n from the log and bring both ln parts to 1 side:
+Then we pull out the T from the log and bring both ln parts to 1 side:
 
 $\frac{ln(10)}{ln(1 + 0.055)} = T$
 
@@ -101,7 +101,7 @@ After solving we get:
 
 T = 43 Years
 
-$\boldsymbol{1_{i}}$
+$\boldsymbol{1_{ii}}$
 
 now we repeat the same steps, this time with n = 12 as it is compounding monthly:
 
@@ -111,9 +111,9 @@ $10000 = 1000(1 + \frac{0.055}{12})^{12T}$
 
 Then we divide through by 1000 and log both sides:
 
-$ln(10) = ln((1 + \frac{0.055}{12})^{12T}))$
+$ln(10) = ln((1 + \frac{0.055}{12})^{12T})$
 
-Then we pull out the n from the log and bring both ln parts to 1 side:
+Then we pull out the 12T from the log and bring both ln parts to 1 side:
 
 $\frac{ln(10)}{ln(1+\frac{0.055}{12})} = 12T$
 
