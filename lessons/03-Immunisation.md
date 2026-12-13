@@ -8,7 +8,7 @@ Immunisation: structuring assets so that r changes as little as possible
 
 
 
-**First Order Properties**
+### First Order Properties
 
 
 
@@ -31,7 +31,7 @@ Given $C_{i}$ > 0 $\tau$ is also the weighted average of times $t_{i}$
 $\tau = \frac{w_{1}t_{1} + w_{2}t_{2} + .... + w_{m}t_{m}}{t_{1} + t_{2} + .... + t_{m}}$
 
 
-**Second Order Properties**
+### Second Order Properties
 
 Proposition:
 
@@ -51,7 +51,7 @@ $c =  \frac{V''(r)}{V(r)}$
 f interest rate is continuously compounded then $c = \frac{\sum_{i=1}^{m} (t_{i})^2C_{i}e^{-rt_{i}}}{C_{i}e^{-rt_{i}}}$
 
 
-**Redington immunisation**
+### Redington immunisation
 
 A cash-flow is redington immune if it satisfies 3 properties
 
