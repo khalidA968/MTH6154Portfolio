@@ -4,13 +4,17 @@
 
 ## Summary
 
-Cash-flow stream: series of payments with an amount and the time it was recieved
+A cash-flow stream is defined as a series of payments, each with an amount and the time they were received
 
-Present Value (PV): Used to compare cash-flow streams by comparing the cumulative current value of each of their payments while accounting for interest
+However it is difficult to compare cash-flow streams as the value of each future payment is different based on the time it was received due to inflation, interest, etc.
 
-$\text{Net Present Value} = NPV(a) = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{i}}$
+Instead we will use the current value of every future payment as a comparison tool instead
 
-For an infninite cash stream, also known as a perpetual, it is:
+**Present Value (PV)**: Used to compare cash-flow streams by comparing the cumulative current value of each of their payments while accounting for interest
+
+$\textbf{Net Present Value NPV} = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{i}}$
+
+For an infinite cash stream, also known as a **perpetual**, it is:
 
 $PV(a) = \frac{a}{1-r}$
 
@@ -23,7 +27,7 @@ $PV(A) = PV(L)$
 
 The Discount factor is the present value of a payment of 1 unit of cash in T years' time.
 
-1 unit of cash in T years' time is worth D(T) now.
+In other words, 1 unit of cash in T years' time is worth D(T) now.
 
 $D(T) = \frac{1}{(1+r_{\text{eff}})^T}$
 
@@ -33,15 +37,15 @@ $NPV = \sum_{i=1}^{n} D(t_{i})a_{i} $
 
 Examples of D(T) at different compounding frequencies:
 
-Monthly: 
+**Monthly**: 
 
 $\frac{1}{(1 + \frac{1}{12}r)^{12T}}$
 
-Continously: 
+**Continously**: 
 
 $\frac{1}{e^{rT}}$
 
-With instantaneous $r(t)$: 
+**With instantaneous** $\boldsymbol{r(t)}$: 
 
 $\frac{1}{e^{\bar{r}(T)T}}$
 
@@ -58,11 +62,13 @@ It is best to consider an equivalent effective interest rate $r$ that a bank wou
 
 $r = (1+R)^{\frac{1}{T}} - 1$
 
-This is known as the Internal rate of return that makes $PV(a) = P$ in the bank.
+This is known as the **Internal rate of return (IRR)** that makes $PV(a) = P$ in the bank.
 
 $P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
 
-Theorem: If $P > 0 , a_{i}, t_{i} > 0$ Then the equation above always have a unique solution.
+**Theorem:**
+
+If $P > 0 , a_{i}, t_{i} > 0$ Then the equation above always have a unique solution.
 
 After solving for r. if $r > r_{\text{eff (market)}}$ Then the investment is a good one
 
