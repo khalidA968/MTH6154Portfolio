@@ -16,7 +16,7 @@ $\textbf{Net Present Value NPV} = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{i}}$
 
 For an infinite cash stream, also known as a **perpetual**, it is:
 
-$NPV(a) = \frac{a}{r}$
+$PV(a) = \frac{a}{r}$
 
 To balance Present Values we must have the PV of all assets held be equal to the PV of all liabilities held
 
