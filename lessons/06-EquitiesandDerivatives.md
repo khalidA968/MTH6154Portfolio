@@ -4,13 +4,13 @@
 
 ## Summary
 
-**Forward Contract**
+### Forward Contract
 
 A Forward contract with maturity T and forward price (agreed upon future price) K is a contract whereby:
 
 Party A commits to selling N shares at K per share to party B
 
-Party B commites to buying N shares at K per share from part A
+Party B commits to buying N shares at K per share from part A
 
 Note: sometimes selling N shares is written as buying -N shares
 
@@ -20,7 +20,7 @@ Note: sometimes selling N shares is written as buying -N shares
 Futures are freely traded in an exchange with certain standardised dates rather than being strictly between two parties with over the counter (OTC) contracts.
 
 
-**Fair Forward Price**
+### Fair Forward Price
 
 With $S_{0}$ being the current price of a stock and D(T) being the discount factor to time T. Then the fair forward price is defined as:
 
@@ -32,7 +32,7 @@ Theorem:
 A bank can enter a forward contract to buy N shares for K without any risk if the fair forward price $F_{T}$ = K
 
 
-**Payoffs of a forward**
+### Payoffs of a forward
 
 In the perspective of someone buying, the forward has value if the current price $S_{T} > K$. This is because they save $S_{T} - K$ by having the forward. Therefore:
 
@@ -49,7 +49,7 @@ Payoff($S_{0}$) = $N(K- S_{T})$
 Insert profit graph
 
 
-**Options**
+### Options
 
 An option differs from a forward contract in that it gives the right to buy/sell an asset at a given date, not the obligation to do so
 
@@ -79,14 +79,14 @@ Notation:
 $(S_{T} - K)^{+} = (S_{T} - K)$ if it is positive and 0 otherwise.
 
 
-**Put-Call Parity**
+### Put-Call Parity
 
 Let C(K,T) be the price of a european call option  that has a strike price K and maturity T, and let P(K,T) be the price of a european pull option under the same conditions.
 
 $C(K,T) - P(K,T) = S_{0} - D(T)K$
 
 
-**American and European options**
+### American and European options
 
 A European option is an option that can only be exercised on the expiry date
 
