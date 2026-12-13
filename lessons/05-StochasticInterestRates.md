@@ -106,8 +106,35 @@ This equation excluding the $\sigma$ term can be used as a measure for the expec
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+The interest rate applicable in one year’s time for a one year deposit is modelled by the random variable
+
+R  = **3%** with probability **0.3** , **3.5%** with probability **0.7**
+
+The inerest rate for a one year deposit is the following:
+
+R  = 5% with probability 0.6 , 8% with probability 0.4
+
+Suppose the amount deposited for 1 year is £500 and the interest rate is continuously compounded so that the principle grows by $e^R$ 
+
+Calculate the Expected Value of the principle after 1 year
+
+interest rate is continuously compounded with the principle growing
+
+### Solution
+
+First we need to calculate the expected value of the interest rate R before we find out how much the principle grows to:
+
+
+E(R) = (first probability)(associated interest rate) + (second probability)(associated interest rate)
+
+$E(R) = (0.6)(0.05) + (0.4)(0.08) = 0.03 + 0.032 = 0.062 =$ 6.2% 
+
+Then we multiply the principle by its growth factor:
+
+$500 * e^{0.062} = 531.98
+
+Therefore the expected value of the principle after the one year deposit is £531.98
+
 
 ## Solved exercises
 
