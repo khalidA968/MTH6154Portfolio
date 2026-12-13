@@ -161,4 +161,12 @@ $C - P = S^{0} - Ke^{-rT}$
 
 [06-EquitiesandDerivatives.xlsx](../spreadsheets/06-EquitiesandDerivatives.xlsx)
 
+Change any of the following:
+
+- Starting Price
+- Strike Price
+- Number of Shares
+
+Watch the data and the payoff graphs update
+
 
