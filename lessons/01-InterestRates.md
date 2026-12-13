@@ -161,12 +161,12 @@ Suppose **$P$** is deposited in a bank account with interest continuously compou
 
   **(a)** The yield curve $\bar{t}(t)$.
 
-  **(b)** The bank balance at time.
+  $\boldsymbol{(b)}$ The bank balance at time.
   
 
 ### Solution:
 
-**3a)** $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
+$\boldsymbol{3a)}$ \bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
 
 
 
