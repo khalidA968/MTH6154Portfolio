@@ -124,7 +124,7 @@ $e^{R} = e^{0.05}$ with probability 0.6 and $e^{0.08}$ with probability 0.4
 
 Therefore the expected value of the growth factor is:
 
-$E(e^{R}) = e^{0.05}(0.6) + $e^{0.08}(0.4) = 1.06400775
+$E(e^{R}) = e^{0.05}(0.6) + $e^{0.08}(0.4) = 1.06400775$
 
 Then we multiply the principle by its growth factor:
 
