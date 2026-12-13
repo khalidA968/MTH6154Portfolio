@@ -16,13 +16,13 @@ Let $V(r)$ be the Present Value of a cash flow at interest rate $r$
 
 Given $V(r) > 0$
 
-$1)$  Effective Duration: 
+$\boldsymbol{1)}$  **Effective Duration**: 
 
 $\nu = \frac{-V'(r)}{V(r)}$
 
 This is nice comparison measure as it is unitless, and since $V(r)$ is decreasing in $r$, $\nu$ is normally positive.
 
-$2)$ Duration of a Cash-flow stream:
+$\boldsymbol{2)}$ **Duration of a Cash-flow stream**:
 
 $\tau = \frac{\sum_{i=1}^{m} C_{i}D(t_{i})t_{i}}{\sum_{i=1}^{m} C_{i}D(t_{i})}$
 
@@ -33,7 +33,7 @@ $\tau = \frac{w_{1}t_{1} + w_{2}t_{2} + .... + w_{m}t_{m}}{t_{1} + t_{2} + .... 
 
 ### Second Order Properties
 
-Proposition:
+**Proposition**:
 
 There exists a constant   $c_{0} \text{ s.t. } \nu = c_{0}\tau$
 
@@ -44,7 +44,7 @@ Otherwise, $\nu = \frac{n}{(1+r)}\tau$
 Note: A cash flow with the same $V(r)$ but a larger duration will decrease faster with r than the other
 
 
-$3)$ Convexity:
+$\boldsymbol{3)}$  **Convexity**:
 
 $c =  \frac{V''(r)}{V(r)}$
 
@@ -55,17 +55,17 @@ f interest rate is continuously compounded then $c = \frac{\sum_{i=1}^{m} (t_{i}
 
 A cash-flow is redington immune if it satisfies 3 properties
 
-$1)$ Zero Order Immune: 
+$\boldsymbol{1)}$  **Zero Order Immune**: 
 
 $PV(\text{assets}) = PV(\text{liabilities})$   or  $V_{A}(r_{0}) = V_{L}(r_{0})$
 
-$1)$ First Order Immune:
+$\boldsymbol{2)}$  **First Order Immune**:
 
 The cash-flow is zero order immune AND the effective durations of the asset and liability cash-flows are equal:
 
 $\nu_{A} = \nu_{L}$ which is equivalent to $\tau_{A} = \tau_{L}$
 
-$1)$ Convexity: 
+$\boldsymbol{3)}$  **Convexity**: 
 
 The convexities of all the assets is greater than or equal to the convexities of all the liabilities
 
@@ -131,10 +131,10 @@ intuitively, if r is very large the duration tends to 1 and if r is very small t
 
 Suppose the nominal interest rate is 4% and is continuously compounded. Compute the following:
 
--  **present value**,
--  **duration**,
--  **effective duration** , and
--  **convexity**
+-  present value
+-  duration
+-  effective duration
+-  convexity
 
 of the following cash-flow streams:
 
