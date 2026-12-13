@@ -14,7 +14,7 @@ However comparing interest rates is difficult when things are compounding at dif
 
 $r_{\text{eff}}$ = the equivalent interest rate if the Principle was compounded annually instead = $\frac{P_{final} -P}{P} = (1+\frac{r}{n})^n - 1$
 
-If it is compounded continuously:
+If interest rate is compounded continuously this changes to:
 
 $r_{\text{eff}} = e^r - 1 \text{ as } lim_{n}^{\infty} P(1+\frac{r}{n})^n \approx Pe^r$
 
