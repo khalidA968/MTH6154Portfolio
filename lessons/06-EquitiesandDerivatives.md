@@ -26,6 +26,7 @@ With $S_{0}$ being the current price of a stock and D(T) being the discount fact
 
 $F_{T} = \frac{S_{0}}{D(T)}$
 
+Assuming that the stock pays no dividends
 
 **Theorem**:
 
@@ -34,18 +35,18 @@ A bank can enter a forward contract to buy N shares for K without any risk if th
 
 ### Payoffs of a forward
 
-In the perspective of someone buying, the forward has value if the current price $S_{T} > K$. This is because they save $S_{T} - K$ by having the forward. Therefore:
+In the perspective of someone buying, the forward has value if the maturity price $S_{T} > K$. This is because they save $S_{T} - K$ by having the forward. Therefore:
 
-Payoff($S_{0}$) = $N(S_{T} - K)$
+Payoff($S_{T}$) = $N(S_{T} - K)$
 
 
 [Buyer Forward Payoff Image](/Images/BuyerForwardPayoff.png)
 
 
-The reverse is true for the counterpart selling, the forward has value if the current price $S_{T} < K$. This is because they gain $K- S_{T}$ by having the forward and forcing a sale at a higher price than market. Therefore
+The reverse is true for the counterpart selling, the forward has value if the maturity price $S_{T} < K$. This is because they gain $K- S_{T}$ by having the forward and forcing a sale at a higher price than market. Therefore
 
 
-Payoff($S_{0}$) = $N(K- S_{T})$
+Payoff($S_{T}$) = $N(K- S_{T})$
 
 
 [Seller Forward Payoff Image](/Images/SellerForwardPayoff.png)
@@ -59,13 +60,13 @@ This means that a part can action an option only if it benefits them and throw i
 
 A call option is an option that gives the right to buy the asset at strike price K, at a maturity date T
 
-A pull option is an option that gives the right to buy the asset at strike price K, at a maturity date T
+A pull option is an option that gives the right to sell the asset at strike price K, at a maturity date T
 
 In the perspective of someone with a call option:
 
 If $S_{T} > K$ the option is used to save $S_{T} - K$
 
-If $S_{T} < K$$ the option is not used and the person will buy at the market price instead.
+If $S_{T} < K$ the option is not used and the person will buy at the market price instead.
 
 
 [Call Option Payoff Image](/Images/CallOptionPayoff.png)
@@ -73,7 +74,7 @@ If $S_{T} < K$$ the option is not used and the person will buy at the market pri
 
 In the perspective of someone with a pull option:
 
-Under similar logic as stated earlier their profic graph looks like:
+Under similar logic as stated earlier their payoff graph looks like:
 
 
 [Put Option Payoff Image](/Images/PutOptionPayoff.png)
@@ -124,7 +125,7 @@ $(ii)$
 
 In this scenario the share price is lower than the strike price. This means it would be cheaper to buy directly from the market than buying using the call option. However as it is an option not a forward, the buyer has the right but not the obligation to buy the shares. Thus the buyer would throw their option away and buy directly from the market
 
-This means they would profit 0 from having the option
+This means they would profit 0 from having the option (excluding option cost)
 
 
 
@@ -171,16 +172,16 @@ Write down an expression of ‘put-call parity’ if interest is continuously-co
 
 Put-call parity: 
 
-P(K,T) and C(K,T) = price of put and call european options, K = strike price, $S^{0}$ = current share price, and T = maturity date
+P(K,T) and C(K,T) = price of put and call european options, K = strike price, $S_{0}$ = current share price, and T = maturity date
 
-$C(K,T) - P(K,T) = S^{0} - D(T)K$
+$C(K,T) - P(K,T) = S_{0} - D(T)K$
 
 since it is continuously compounded
 
 $D(T) = e^{-rT}$
 
 Therefore:
-$C - P = S^{0} - Ke^{-rT}$
+$C - P = S_{0} - Ke^{-rT}$
 
 
 ## Spreadsheet
