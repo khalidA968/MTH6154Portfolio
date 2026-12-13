@@ -90,8 +90,22 @@ Settlement Risk: counterparties that fail to go through with their end of an agr
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+A cash-flow stream generates £2000 every 2 years and £3000 every 3 years for a total of 10 years
+
+What is the Present Value of the cash-flow stream?
+
+**Solution**
+
+
+
+
+
+
+
+
+
+
+
 
 ## Solved exercises
 
