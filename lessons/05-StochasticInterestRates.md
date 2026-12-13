@@ -83,7 +83,7 @@ $`X_{1}....X_{n} \sim \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+...
 - $4$) $R(1,2),.....,R(n-1,n)$ are identically distributed (unrealistic as the greater uncertainty in a later date's rate will affect the distribution)
 
 
-$R(0,1) is the rate set by the banks for a 1 year deposit and so is a number not a R.V. The rest $R_{2},......,R_{n}$ are iid random variables $N \sim (\mu,\sigma^{2})$
+$R(0,1)$ is the rate set by the banks for a 1 year deposit and so is a number not a R.V. The rest $R_{2},......,R_{n}$ are iid random variables $N \sim (\mu,\sigma^{2})$
 
 
 **Proposition**:
