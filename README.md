@@ -21,7 +21,7 @@ module MTH6154 Financial Mathematics I.
 ## AI use
 
 - Asked how `NORM.INV` function worked in excel
-- Asked about how to replicate the following symbols/terminology in LaTeX:\
-- $\mu,\tau,\Delta,\infty,\approx,\geq,\int_{a}^{b},\nu$\
-- Asked how to avoid two * in 1 line being registered as text instead of math:\
+- Asked about how to replicate the following symbols/terminology in LaTeX:
+- $\mu,\tau,\Delta,\infty,\approx,\geq,\int_{a}^{b},\nu$
+- Asked how to avoid two * in 1 line being registered as text instead of math:
 (solution to use $ followed by ` instead of just $)
