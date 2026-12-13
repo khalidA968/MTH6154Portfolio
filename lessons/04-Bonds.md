@@ -6,7 +6,7 @@
 
 ### Key Definitions
 
-- Bond: a loan you buy that pays fixed coupons and a lump sum at the maturation date
+- Bond: a loan you buy that pays fixed coupons and a lump sum at the maturity date
 - Bond value: the sum of the present value of each payment not including the issue price
 - Fair price of a bond: The price where no one can make risk-free money for free (according to the no arbitrage principle)
 - Issue price: the amount paid for the bond
@@ -18,7 +18,7 @@
   - if R <  1 then a coupon is redeemable below par
 
 
-### Abitrage
+### Arbitrage
 
 Arbitrage is an investment that guarantees a risk-free profit:
 
@@ -29,13 +29,13 @@ In an ideal frictionless and costless market, constant buying and selling will c
 
 **Theorem**:
 
-Under the no arbitrage principle, if two financial instruments have the same cash-flow streams, they have the same current price. The current price of a fixed cash-flow steam is equal to the present value of this cash-flow stream.
+Under the no arbitrage principle, if two financial instruments have the same cash-flow streams, they have the same current price. The current price of a fixed cash-flow stream is equal to the present value of this cash-flow stream.
 
 **Corollary**:
 
-No arbitrage price of a bond is equal to its present value.
+The No-arbitrage price of a bond is equal to its present value.
 
-From this Theorem and Corollary we can express the price of any bond as a the price of a series of unit zero coupon bonds (bonds that pay 1 unit of cash at time T of expiry). 
+From this Theorem and Corollary we can express the price of any bond as the price of a series of unit zero coupon bonds (bonds that pay 1 unit of cash at time T of expiry). 
 
 $V_{T} = D(T)$
 
@@ -44,7 +44,7 @@ $V_{T} = D(T)$
 
 It is the IRR of the bond and the unique solution to the equation:
 
-$P_{0} =\frac{RP}{(1+r)^{T}} + \sum_{i=1}^{n} \frac{c_{i}}{(1+r_{i})^{t_{i}}}$
+$P_{0} =\frac{RP}{(1+r)^{T}} + \sum_{i=1}^{n} \frac{c_{i}}{(1+r)^{t_{i}}}$
 
 
 
@@ -66,7 +66,7 @@ Given that there is no redemption payment, there is no final extra amount added 
 
 Therefore the cash-flow stream will look like:
 
-$(1250,1250,1250,1250,1250,1250,1250,1250,1250,1250)$
+$(1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250,1250)$
 
 
 
@@ -121,7 +121,7 @@ $\boldsymbol{7_{ii})}$          $500000(\frac{0.04}{2})$ = £10000
 
 [04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx)
 
-Change any of the inputs in the inputs section and see how the cash flow stream and the coupon price updates
+Change any of the inputs in the inputs section and see how the cash flow stream and the coupon price update
 
 Compare coupon price calculator to Excel's coupon price function
 
