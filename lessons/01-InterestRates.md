@@ -18,13 +18,13 @@ If it is compounded continuously:
 
 $r_{\text{eff}} = e^r - 1 \text{ as } lim_{n}^{\infty} P(1+\frac{r}{n})^n \approx Pe^r$
 
-**Inflation**
+### Inflation
 
 $r_{inf}  = \text{inflation rate}$
 
 $r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r}$
 
-**Variable Interest Rate**
+### Variable Interest Rate
 
 Variable interest rates always assume a continuously compounded r.
 
@@ -34,7 +34,7 @@ $r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta text{ principle function at time t}}{\
 
 $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
-**Yield Curve**
+### Yield Curve
 
 $\bar{r}(t)$ = average rate of interest over the interval 0 to t
 
