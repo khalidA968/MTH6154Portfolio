@@ -1,5 +1,5 @@
 
-# 1. Interest rates
+# 1. Stochastic Interest Rates
 
 [Back to contents](../README.md)
 
@@ -174,6 +174,6 @@ No because e is not a linear function.
 
 ## Spreadsheet
 
-[01-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx)
+[05-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx)
 
 
