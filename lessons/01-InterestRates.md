@@ -35,7 +35,7 @@ $r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r_{inf}}$
 Note: Variable interest rates always assume a continuously compounded r
 
 
-Interest rates are not always static and can changing depending on the time t
+Interest rates are not always static and can change depending on the time t
 
 $r(t)$ = interest rate at time t
 
@@ -199,9 +199,9 @@ t = 11.99 years ~ 12 years
 
 Suppose **$P$** is deposited in a bank account with interest continuously compounded at rate $r(t)$. Write down an expression, in terms of $r(t)$, for:
 
-  $\boldsymbol{(a)}$ The yield curve $\bar{t}(t)$.
+  $\boldsymbol{(a)}$ The yield curve $\bar{r}(t)$.
 
-  $\boldsymbol{(b)}$ The bank balance at time.
+  $\boldsymbol{(b)}$ The bank balance at time t.
   
 
 ### Solution:
