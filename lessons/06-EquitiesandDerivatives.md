@@ -116,7 +116,7 @@ $(i)$ Since the share price is greater than the strike price, the buyer is happy
 
 The amount saved would be equal to:
 
-$N(S_{T}-K) = 20(80-40) = 20(40) = 800$
+$N(S_{T}-K) = 20(80-50) = 20(30) = 600$
 
 Thus they would save £800 by using their call option
 
