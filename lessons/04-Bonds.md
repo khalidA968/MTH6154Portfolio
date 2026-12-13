@@ -4,7 +4,7 @@
 
 ## Summary
 
-**Key Definitions**
+### Key Definitions
 
 Bond: a loan you buy that pays fixed coupons and a lump sum at the maturation date
 
@@ -25,14 +25,14 @@ if R >  1 then a coupon is redeemable above par
 if R <  1 then a coupon is redeemable below par
 
 
-**Abitrage**
+### Abitrage
 
 Arbitrage is an investment that guarantees a risk-free profit:
 
 In an ideal frictionless and costless market, constant buying and selling will close all arbitrage opportunities that open up
 
 
-**Law of one price**
+### Law of one price
 
 Theorem:
 
@@ -47,7 +47,7 @@ From this Theorem and Corollary we can express the price of any bond as a the pr
 $V_{T} = D(T)$
 
 
-**Bond Yield**
+### Bond Yield
 
 It is the IRR of the bond and the unique solution to the equation:
 
