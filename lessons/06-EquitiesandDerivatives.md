@@ -159,5 +159,6 @@ $C - P = S^{0} - Ke^{-rT}$
 
 ## Spreadsheet
 
-[06-EquitiesandDerivatives.xlsx](../spreadsheets/06-EquitiesandDerivatives.xlsx): what it
-does, which cells to change and what to look at.
+[06-EquitiesandDerivatives.xlsx](../spreadsheets/06-EquitiesandDerivatives.xlsx)
+
+
