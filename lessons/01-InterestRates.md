@@ -166,11 +166,11 @@ Suppose **$P$** is deposited in a bank account with interest continuously compou
 
 ### Solution:
 
-*$\textbf{3a)}$ $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
+**3a)** $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
 
 
 
-$3b)$ Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
+**3_{b})** Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
 
 ## Spreadsheet
