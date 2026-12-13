@@ -120,7 +120,9 @@ $N(S_{T}-K) = 20(80-40) = 20(40) = 800$
 
 Thus they would save £800 by using their call option
 
-$(i)$ In this scenario the share price is lower than the strike price. This means it would be cheaper to buy directly from the market than buying using the call option. However as it is an option not a forward, the buyer has the right but not the obligation to buy the shares. Thus the buyer would throw their option away and buy directly from the market
+$(ii)$ 
+
+In this scenario the share price is lower than the strike price. This means it would be cheaper to buy directly from the market than buying using the call option. However as it is an option not a forward, the buyer has the right but not the obligation to buy the shares. Thus the buyer would throw their option away and buy directly from the market
 
 This means they would profit 0 from having the option
 
