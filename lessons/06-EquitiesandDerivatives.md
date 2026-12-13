@@ -27,7 +27,7 @@ With $S_{0}$ being the current price of a stock and D(T) being the discount fact
 $F_{T} = \frac{S_{0}}{D(T)}$
 
 
-Theorem:
+**Theorem**:
 
 A bank can enter a forward contract to buy N shares for K without any risk if the fair forward price $F_{T}$ = K
 
@@ -38,7 +38,8 @@ In the perspective of someone buying, the forward has value if the current price
 
 Payoff($S_{0}$) = $N(S_{T} - K)$
 
-Insert profit graph
+
+**Insert profit graph**
 
 
 The reverse is true for the counterpart selling, the forward has value if the current price $S_{T} < K$. This is because they gain $K- S_{T}$ by having the forward and forcing a sale at a higher price than market. Therefore
@@ -46,7 +47,8 @@ The reverse is true for the counterpart selling, the forward has value if the cu
 
 Payoff($S_{0}$) = $N(K- S_{T})$
 
-Insert profit graph
+
+**Insert profit graph**
 
 
 ### Options
@@ -65,13 +67,16 @@ If $S_{T} > K$ the option is used to save $S_{T} - K$
 
 If $S_{T} < K$$ the option is not used and the person will buy at the market price instead.
 
-Insert profit graph
+
+**Insert profit graph**
+
 
 In the perspective of someone with a pull option:
 
 Under similar logic as stated earlier their profic graph looks like:
 
-Insert profit graph
+
+**Insert profit graph**
 
 
 Notation:
@@ -92,7 +97,7 @@ A European option is an option that can only be exercised on the expiry date
 
 An American option is an option that can be exercised on or before the expiry date
 
-Theorem:
+**Theorem**:
 
 It is never optimal to early exercise an american call option
 
@@ -106,37 +111,37 @@ notes), worked step by step.
 ## Solved exercises
 
 
-**Question 1:**
+### Question 1:
 
 Explain briefly what is meant by:
 
-  (a)  A forward contract.
+  $\boldsymbol{(a)}$  A forward contract.
 
-  (b)  A European call option.
+  $\boldsymbol{(b)}$  A European call option.
 
-  (c)  An American put option.
+  $\boldsymbol{(c)}$  An American put option.
   
 
-**Solution:**
+### Solution:
 
-$1_{a})$ A forward contract is a contract with maturity T and forward price K between two paties where:
+$\boldsymbol{1a)}$ A forward contract is a contract with maturity T and forward price K between two paties where:
 
 Party A commits to buying N shares at K per share from party B
 
 Party B commits to selling N shares at K per share to party A
 
-$1_{b})$ A European call option is an option that gives the owner the right to buy an asset at the strike price and allows them to buy it on the expiry date
+$\boldsymbol{1b)}$ A European call option is an option that gives the owner the right to buy an asset at the strike price and allows them to buy it on the expiry date
 
-$1_{c})$ A American put option is an option that gives the owner the right to sell an asset at the strike price and allows them to sell it at any time up to and including the expiry date
+$\boldsymbol{1c)}$ A American put option is an option that gives the owner the right to sell an asset at the strike price and allows them to sell it at any time up to and including the expiry date
 
 
 
-**Question 3:**
+### Question 3:
 
 Write down an expression of ‘put-call parity’ if interest is continuously-compounded.
   
 
-**Solution:**
+### Solution:
 
 Put-call parity: 
 
