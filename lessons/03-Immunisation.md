@@ -99,9 +99,11 @@ Now as the interest rate is continuously compounded we know that the effective d
 
 $c=\nu$
 
-And we calculate the duration using the formula:
+And we calculate the durations using the duration formula with our values subbed in
 
-$\tau = \nu = \frac{{\frac{7500}{e^{0.21}}}{2026.46} = 3$ years
+$\tau = \nu = \frac{{\frac{7500}{e^{0.21}}}{2026.46} = 3$
+
+Therefore the duration and effective duration of this cash-flow is 3 years
 
 
 
