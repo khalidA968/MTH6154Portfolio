@@ -175,5 +175,6 @@ $\boldsymbol{2_{ii})}$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/02-PresentValue.xlsx)
+
+
