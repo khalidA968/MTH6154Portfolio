@@ -10,7 +10,7 @@ However it is difficult to compare cash-flow streams as the value of each future
 
 Instead we will use the current value of every future payment as a comparison tool instead
 
-**Present Value (PV)**: Used to compare cash-flow streams by comparing the  current value of each of their payments while accounting for interest
+**Present Value (PV)**: Used to compare cash-flow streams by comparing the cumulative current value of each of their payments while accounting for interest
 
 $\textbf{Net Present Value NPV} = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{i}}$
 
