@@ -181,5 +181,7 @@ $c = \frac{\frac{13500}{e^{0.12}} + \frac{24000}{e^{0.16}}}{2609} = 12.4$ years
 
 [03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx)
 
+Change/add entries in the cash flow column, and the nominal interest rate
 
+See how the present values update as well as the durations and convexity
 
