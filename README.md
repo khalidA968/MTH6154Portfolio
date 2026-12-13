@@ -22,3 +22,12 @@ module MTH6154 Financial Mathematics I.
 
 Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
 my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
+
+Asked how NORM.INV function worked in excel
+Asked about how to replicate the following symbols/terminology in LaTeX:
+
+$\mu,\tau,\Delta,\infty,\approx,\geq,\int_{a}^{b},\nu$
+
+Asked how to avoid two * in 1 line being registered as text instead of math:
+
+(solution to use $ followed by ` instead of just $)
