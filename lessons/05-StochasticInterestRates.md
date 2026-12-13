@@ -52,20 +52,20 @@ It is always positive and is used to model stock prices and interest rates
 
 Note: $E(X) \neq e^{E(Y)} $
 
-Proposition 1:
+**Proposition 1**:
 
 if X is $\text{Lognormal}(\mu,\sigma^{2})$ then:
 
 $E(X) = e^{(\mu + \frac{\sigma^{2})}{2}}$
 
 
-Proposition 2 :
+**Proposition 2**:
 
 
 $\text{Var}(X) = e^{2\mu + \sigma^{2}} (e^{\sigma^2}-1)$
 
 
-Proposition 3:
+**Proposition 3**:
 
 if $`X_{1} \sim \text{Lognormal}(\mu_{1},\sigma_{1}^{2})  \cdots X_{n} \sim \text{Lognormal}(\mu_{n},\sigma_{n}^{2})`$ are independent then:
 
@@ -75,21 +75,18 @@ $`X_{1}....X_{n} \sim \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+...
 
 ### Rolling deposits
 
-Assumptions:
+**Assumptions**:
 
-$1$) Continuously compounded interest rate between $i$ and $i+1$ denoted $R(i,i+1)$
-
-$2$) $R(1,2),.....,R(n-1,n)$ are normal
-
-$3$) $R(1,2),.....,R(n-1,n)$ are independent (unrealistic as interest rates tend to affect one another)
-
-$4$) $R(1,2),.....,R(n-1,n)$ are identically distributed (unrealistic as the greater uncertainty in a later date's rate will affect the distribution)
+- $1$) Continuously compounded interest rate between $i$ and $i+1$ denoted $R(i,i+1)$
+- $2$) $R(1,2),.....,R(n-1,n)$ are normal
+- $3$) $R(1,2),.....,R(n-1,n)$ are independent (unrealistic as interest rates tend to affect one another)
+- $4$) $R(1,2),.....,R(n-1,n)$ are identically distributed (unrealistic as the greater uncertainty in a later date's rate will affect the distribution)
 
 
 $R(0,1) is the rate set by the banks for a 1 year deposit and so is a number not a R.V. The rest $R_{2},......,R_{n}$ are iid random variables $N \sim (\mu,\sigma^{2})$
 
 
-Proposition:
+**Proposition**:
 
 Cash deposited at time $n$ is equal to:
 
@@ -115,27 +112,26 @@ notes), worked step by step.
 ## Solved exercises
 
 
-**Question 1:**
+### Question 1:
 
 The interest rate applicable in one year’s time for a one year deposit is modelled by the random variable
 
-R  = 3% with probability 0.3 , 3.5% with probability 0.7
+R  = **3%** with probability **0.3** , **3.5%** with probability **0.7**
 
-You place a deposit of in a year’s time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
+You place a deposit of in a year’s time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions:
 
- (a)   is the continuously compounded rate, so that cash grows by a factor of $e^R$
-
- (b)   is the effective (spot) rate, so that cash grows by a factor of $(1+R)$
+- $\boldsymbol{(a)}$   is the continuously compounded rate, so that cash grows by a factor of $e^R$
+- $\boldsymbol{(b)}$   is the effective (spot) rate, so that cash grows by a factor of $(1+R)$
   
 
-**Solution:**
+### Solution:
 
 
-$1_{a}$
+$\boldsymbol{1a)}$
 
 $E(Pe^{R}) = Pe^{0.03}(0.3) + Pe^{0.035}(0.7) = 0.3091P + 0.7249P = 1.03407P$
 
-$1_{b}$
+$\boldsymbol{1b)}$
 
 (1+R) = 1.03 with probability 0.3, 1.035 with probability 0.7
 
@@ -144,37 +140,34 @@ P(1+R) = 1.03P with probability 0.3, 1.035P with probability 0.7
 $E(P(1+R) = 1.03P(0.3) + 1.035P(0.7) = 1.0335P$
 
 
-**Question 2:**
+### Question 2:
 
 Take the same random interest rate as in Exercise 1,
 and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor .
 
- (a)   Find the expected rate $E(R)$
-
- (b)   Find $e^{E(R)}$, the growth factor of your deposit using the expected rate.
-
- (c)   Find $e^{E(R)}$, the expected growth factor.
-
- (d)  Should $E(e^R)$ $not be the same as $e^{E(R)}$?
+ - $\boldsymbol{(a)}$   Find the expected rate $E(R)$
+ - $\boldsymbol{(b)}$   Find $e^{E(R)}$, the growth factor of your deposit using the expected rate.
+ - $\boldsymbol{(c)}$   Find $e^{E(R)}$, the expected growth factor.
+ - $\boldsymbol{(d)}$  Should $E(e^R)$ $not be the same as $e^{E(R)}$?
   
 
-**Solution:**
+### Solution:
 
-$2_{a}$
+$\boldsymbol{2a)}$
 
 $E(R) = 0.03 * 0.3 + 0.035*0.7 = 0.035 = 3.35%$
 
 
-$2_{b}$
+$\boldsymbol{2b)}$
 
 $e^{E(R)} = e^{0.0335} = 1.03406744$
 
 
-$2_{c}$
+$\boldsymbol{2c)}$
 
 E(e^{R}) = 0.3e^{0.03} + 0.7e^{0.035} = 1.034070
 
-$2_{d}$
+$\boldsymbol{2d)}$
 
 No because e is not a linear function.
 
