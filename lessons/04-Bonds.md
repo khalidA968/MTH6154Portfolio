@@ -94,7 +94,7 @@ $\boldsymbol{7_{i})}$    The numbers $(0.95,0.92,0.86,0.84)$ are also called the
 
 
 
-$\boldsymbol{7_{ii})}$          500000(\frac{0.04}{2})$ = £10000
+$\boldsymbol{7_{ii})}$          $500000(\frac{0.04}{2})$ = £10000
 
  $P = 10000(0.95+0.92+0.86+0.84)$
 
