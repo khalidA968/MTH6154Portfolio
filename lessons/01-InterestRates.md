@@ -90,7 +90,7 @@ notes), worked step by step.
 ## Solved exercises
 
 
-**Question 1:**
+###Question 1:
 
 Suppose you put £700 in a bank account with nominal interest rate 3%.
 
@@ -111,7 +111,7 @@ Suppose you put £700 in a bank account with nominal interest rate 3%.
   Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1000?
   
 
-**Solution:**
+###Solution:
 
 $1a_{i})$    $700(1.03)^3 = 765$
 
@@ -155,18 +155,18 @@ t = 11.99 years ~ 12 years
 
 
 
-**Question 3:**
+###Question 3:
 
 Suppose **$P$** is deposited in a bank account with interest continuously compounded at rate $r(t)$. Write down an expression, in terms of $r(t)$, for:
 
-  (a) The yield curve $\bar{t}(t)$.
+  **(a)** The yield curve $\bar{t}(t)$.
 
-  (b) The bank balance at time.
+  **(b)** The bank balance at time.
   
 
-**Solution:**
+###Solution:
 
-$3a)$ $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
+**$3a)$** $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
 
 
 
