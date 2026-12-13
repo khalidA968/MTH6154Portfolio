@@ -76,7 +76,7 @@ In the perspective of someone with a pull option:
 Under similar logic as stated earlier their profic graph looks like:
 
 
-**Insert profit graph**
+(../Images/PutOptionPayoff.png)
 
 
 Notation:
