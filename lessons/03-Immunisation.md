@@ -61,7 +61,7 @@ $PV(\text{assets}) = PV(\text{liabilities})$   or  $V_{A}(r_{0}) = V_{L}(r_{0})$
 
 $\boldsymbol{2)}$  **First Order Immune**:
 
-The cash-flow is zero order immune AND the effective durations of the asset and liability cash-flows are equal:
+The cash-flow is zero order immune AND the effective durations of the asset and liabilities are equal:
 
 $\nu_{A} = \nu_{L}$ which is equivalent to $\tau_{A} = \tau_{L}$
 
