@@ -1,4 +1,4 @@
-# 1. Interest rates
+# 6. Equities and Derivatives
 
 [Back to contents](../README.md)
 
