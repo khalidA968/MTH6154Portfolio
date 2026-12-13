@@ -76,7 +76,7 @@ In the perspective of someone with a pull option:
 Under similar logic as stated earlier their profic graph looks like:
 
 
-(../Images/PutOptionPayoff.png)
+[Put Option Payoff](/Images/PutOptionPayoff.png)
 
 
 Notation:
