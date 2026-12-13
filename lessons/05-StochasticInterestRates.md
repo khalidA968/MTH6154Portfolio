@@ -174,5 +174,6 @@ No because e is not a linear function.
 
 ## Spreadsheet
 
-[01-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx)
+
+
