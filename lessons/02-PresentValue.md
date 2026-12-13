@@ -137,7 +137,7 @@ Remark: In general you cannot find the **IRR** with a closed formula, but in thi
 
 
 
-  $\boldsymbol{1)}$    P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
+  $\boldsymbol{1)}$    $P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
    
    $1000 = \frac{500}{(1+r)^2} + \frac{750}{(1+r)^4}$
     
