@@ -177,4 +177,6 @@ $\boldsymbol{2_{ii})}$
 
 [02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx)
 
+Change/add cash flow entries in the Cash flow column, and change the nominal interest rate and see the new NPV
 
+Compare this NPV to the one calculated by the excel function
