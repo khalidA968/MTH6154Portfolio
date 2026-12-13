@@ -6,13 +6,13 @@
 
 ### Interest Rate
 
-Let P = Principle, r = nominal interest rate, T is total duration in years, and n = the number of times the principle is compounded per year
+Let P = principal, r = nominal interest rate, T is total duration in years, and n = the number of times the principal is compounded per year
 
 **Interest Rate Formula**: $P_{\text{final}} = P(1 + \frac{r}{n})^{nT}$
 
 However comparing interest rates is difficult when things are compounding at different rates, so we use effective interest rate $r_{\text{eff}}$ instead.
 
-$r_{\text{eff}}$ = the equivalent interest rate if the Principle was compounded annually instead = $\frac{P_{final} -P}{P} = (1+\frac{r}{n})^n - 1$
+$r_{\text{eff}}$ = the equivalent interest rate if the principal was compounded annually instead = $\frac{P_{final} -P}{P} = (1+\frac{r}{n})^n - 1$
 
 If interest rate is compounded continuously this changes to:
 
@@ -26,7 +26,7 @@ $lim_{n}^{\infty} (1+\frac{r}{n})^n \approx e^r$
 
 $r_{inf}  = \text{inflation rate}$
 
-Inflation rate can also affect how the principle grows so we need to account for its effect to find the true interest rate $r$
+Inflation rate can also affect how the principal grows so we need to account for its effect to find the true interest rate $r$
 
 $r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r_{inf}}$
 
@@ -39,7 +39,7 @@ Interest rates are not always static and can changing depending on the time t
 
 $r(t)$ = interest rate at time t
 
-$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta \text{ principle function at time t}}{\text{principle function at time t}}$
+$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta \text{ principal function at time t}}{\text{principal function at time t}}$
 
 $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
@@ -217,7 +217,7 @@ $\boldsymbol{3b)}$ Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
 [01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx)
 
-The spreadsheet takes in the principle, nominal interest, compounding frequency, and total years of growth as inputs and calculates the final principal value and the effective interest rate.
+The spreadsheet takes in the principal, nominal interest, compounding frequency, and total years of growth as inputs and calculates the final principal value and the effective interest rate.
 
 Change any of the inputs and see how the effective interest rate and final value are affected.
 
