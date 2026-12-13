@@ -91,7 +91,7 @@ $10000 = 1000(1 + \frac{0.055}{1})^{T}$
 
 Then we divide through by 1000 and log both sides:
 
-$ln(10) = ln(1 + \frac{0.055}{1}^{T})$
+$ln(10) = ln((1 + \frac{0.055}{1})^{T})$
 
 Then we pull out the n from the log and bring both ln parts to 1 side:
 
@@ -111,7 +111,7 @@ $10000 = 1000(1 + \frac{0.055}{12})^{12T}$
 
 Then we divide through by 1000 and log both sides:
 
-$ln(10) = ln(1 + \frac{0.055}{12})^{12T})$
+$ln(10) = ln((1 + \frac{0.055}{12})^{12T}))$
 
 Then we pull out the n from the log and bring both ln parts to 1 side:
 
