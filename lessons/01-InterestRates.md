@@ -165,17 +165,17 @@ $\boldsymbol{1a_{iv})}$    $700e^{0.09} = 766$
 
 $\boldsymbol{1b_{i})}$   3%
 
-$\boldsymbol{1b_{ii})}$    $(1 + \frac{0.03}{12})^{12} - 1 = 0.0304 = 3.04%$
+$\boldsymbol{1b_{ii})}$    $(1 + \frac{0.03}{12})^{12} - 1 = 0.0304 =$ 3.04%
 
-$\boldsymbol{1b_{iii})}$    $(1 + \frac{0.03}{2})^2 - 1 = 0.0302 = 3.02%$
+$\boldsymbol{1b_{iii})}$    $(1 + \frac{0.03}{2})^2 - 1 = 0.0302 =$ 3.02%
 
-$\boldsymbol{1b_{iv})}$    $e^{0.03} -1 = 0.0305 = 3.05%$
+$\boldsymbol{1b_{iv})}$    $e^{0.03} -1 = 0.0305 =$ 3.05%
 
 
 
-$\boldsymbol{1c_{i})}$   $\frac{0.03 - 0.02}{1 + 0.02} = 0.0098 = 0.98%$
+$\boldsymbol{1c_{i})}$   $\frac{0.03 - 0.02}{1 + 0.02} = 0.0098 = $ 0.98%
 
-$\boldsymbol{1c_{ii})}$    $\frac{0.0304- 0.02}{1 + 0.02} = 0.0102 = 1.02%$
+$\boldsymbol{1c_{ii})}$    $\frac{0.0304- 0.02}{1 + 0.02} = 0.0102 =$ 1.02%
 
 $\boldsymbol{1c_{iii})}$   1%
 
@@ -206,7 +206,7 @@ Suppose **$P$** is deposited in a bank account with interest continuously compou
 
 ### Solution:
 
-$\boldsymbol{3a)}$ \bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
+$\boldsymbol{3a)}$ $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
 
 
 
