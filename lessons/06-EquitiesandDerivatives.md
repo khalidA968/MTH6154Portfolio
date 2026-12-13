@@ -10,14 +10,14 @@ A Forward contract with maturity T and forward price (agreed upon future price) 
 
 Party A commits to selling N shares at K per share to party B
 
-Party B commits to buying N shares at K per share from part A
+Party B commits to buying N shares at K per share from party A
 
 Note: sometimes selling N shares is written as buying -N shares
 
 **Futures vs Forwards**
 
 
-Futures are freely traded in an exchange with certain standardised dates rather than being strictly between two parties with over the counter (OTC) contracts.
+Futures are freely traded on an exchange with certain standardised dates rather than being strictly between two parties with over the counter (OTC) contracts.
 
 
 ### Fair Forward Price
@@ -35,7 +35,7 @@ A bank can enter a forward contract to buy N shares for K without any risk if th
 
 ### Payoffs of a forward
 
-In the perspective of someone buying, the forward has value if the maturity price $S_{T} > K$. This is because they save $S_{T} - K$ by having the forward. Therefore:
+From the perspective of someone buying, the forward has value if the maturity price $S_{T} > K$. This is because they save $S_{T} - K$ by having the forward. Therefore:
 
 Payoff($S_{T}$) = $N(S_{T} - K)$
 
@@ -43,7 +43,7 @@ Payoff($S_{T}$) = $N(S_{T} - K)$
 [Buyer Forward Payoff Image](/Images/BuyerForwardPayoff.png)
 
 
-The reverse is true for the counterpart selling, the forward has value if the maturity price $S_{T} < K$. This is because they gain $K- S_{T}$ by having the forward and forcing a sale at a higher price than market. Therefore
+The reverse is true for the counterparty selling, the forward has value if the maturity price $S_{T} < K$. This is because they gain $K- S_{T}$ by having the forward and forcing a sale at a higher price than market. Therefore
 
 
 Payoff($S_{T}$) = $N(K- S_{T})$
@@ -56,7 +56,7 @@ Payoff($S_{T}$) = $N(K- S_{T})$
 
 An option differs from a forward contract in that it gives the right to buy/sell an asset at a given date, not the obligation to do so
 
-This means that a part can action an option only if it benefits them and throw it away otherwise
+This means that a part can exercise an option only if it benefits them and throw it away otherwise
 
 A call option is an option that gives the right to buy the asset at strike price K, at a maturity date T
 
@@ -106,7 +106,7 @@ As a result of this $P(\text{American Call Option}) = P(\text{European Call Opti
 
 ## My example
 
-Suppose you bought a call option at strike price K = £50 per share for 20 shares. What would be the payoff if the share price at maturation was:
+Suppose you bought a call option at strike price K = £50 per share for 20 shares. What would be the payoff if the share price at maturity was:
 
 - $(i) S_{T} = 80$
 - $(ii) S_{T} = 20$
@@ -125,7 +125,7 @@ $(ii)$
 
 In this scenario the share price is lower than the strike price. This means it would be cheaper to buy directly from the market than buying using the call option. However as it is an option not a forward, the buyer has the right but not the obligation to buy the shares. Thus the buyer would throw their option away and buy directly from the market
 
-This means they would profit 0 from having the option (excluding option cost)
+This means they would payoff 0 from having the option (excluding option cost)
 
 
 
@@ -151,7 +151,7 @@ Explain briefly what is meant by:
 
 ### Solution:
 
-$\boldsymbol{1a)}$ A forward contract is a contract with maturity T and forward price K between two paties where:
+$\boldsymbol{1a)}$ A forward contract is a contract with maturity T and forward price K between two parties where:
 
 Party A commits to buying N shares at K per share from party B
 
@@ -159,7 +159,7 @@ Party B commits to selling N shares at K per share to party A
 
 $\boldsymbol{1b)}$ A European call option is an option that gives the owner the right to buy an asset at the strike price and allows them to buy it on the expiry date
 
-$\boldsymbol{1c)}$ A American put option is an option that gives the owner the right to sell an asset at the strike price and allows them to sell it at any time up to and including the expiry date
+$\boldsymbol{1c)}$ An American put option is an option that gives the owner the right to sell an asset at the strike price and allows them to sell it at any time up to and including the expiry date
 
 
 
