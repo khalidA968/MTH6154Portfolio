@@ -20,7 +20,7 @@ $r_{\text{eff}} = e^r - 1 $
 
 as we limit n to infinity of the original formula to get:
 
-$lim_{n}^{\infty} P(1+\frac{r}{n})^n \approx Pe^r$
+$lim_{n}^{\infty} (1+\frac{r}{n})^n \approx e^r$
 
 ### Inflation
 
