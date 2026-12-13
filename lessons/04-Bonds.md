@@ -13,10 +13,9 @@
 - Face value: also called the principal. This determines the redemption payment and the value of each coupon
 - Coupon rate: an annualised percentage of the face value   coupon = coupon rate x face value / coupon frequency
 - redemption value: value of lump sum added on top of the last coupon. Normally expressed as a fraction of the face value.
-
-- if R =  1 then a coupon is redeemable at par
-- if R >  1 then a coupon is redeemable above par
-- if R <  1 then a coupon is redeemable below par
+  - if R =  1 then a coupon is redeemable at par
+  - if R >  1 then a coupon is redeemable above par
+  - if R <  1 then a coupon is redeemable below par
 
 
 ### Abitrage
