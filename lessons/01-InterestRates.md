@@ -166,7 +166,7 @@ Suppose **$P$** is deposited in a bank account with interest continuously compou
 
 ### Solution:
 
-**$3a)$** $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
+*$\textbf{3a})$ $\bar{r}(t) = \frac{1}{t} \int_{0}^{t} r(u)du$
 
 
 
