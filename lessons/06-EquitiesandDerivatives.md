@@ -107,8 +107,8 @@ As a result of this $P(\text{American Call Option}) = P(\text{European Call Opti
 
 Suppose you bought a call option at strike price K = £50 per share for 20 shares. What would be the payoff if the share price at maturation was:
 
--$(i) S_{T} = 80$
--$(ii) S_{T} = 20$
+- $(i) S_{T} = 80$
+- $(ii) S_{T} = 20$
 
 ### Solution
 
