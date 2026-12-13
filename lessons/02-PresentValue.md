@@ -16,7 +16,7 @@ $\textbf{Net Present Value NPV} = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{i}}$
 
 For an infinite cash stream, also known as a **perpetual**, it is:
 
-$NPV(a) = \frac{a}{1-r}$
+$NPV(a) = \frac{a}{r}$
 
 To balance Present Values we must have the PV of all assets held be equal to the PV of all liabilities held
 
@@ -98,7 +98,7 @@ What is the Present Value of the cash-flow stream?
 
 ### Solution
 
-Since this cash flow stream goes on for only 10 years we will map it out using the PV function covered above:
+Since this cash flow stream goes on for only 9 years we will map it out using the PV function covered above:
 
 Firstly we generate £2000 on the second,fourth,sixth, and eight years
 
@@ -161,7 +161,7 @@ After graduation you have two job offers, both for a fixed term of **3** years:
   
   Company **B** offers you a signing bonus of **£15000** when you start the job, and then a constant salary of **£79000** at the end of each of the three years.
 
-By comparing the present values of the pay packages, determine which company offers the better deal if the interest rate is and is compounded
+By comparing the present values of the pay packages, determine which company offers the better deal if the interest rate is 3.75% and is compounded
 
   $\boldsymbol{(i)}$ annually,
   
