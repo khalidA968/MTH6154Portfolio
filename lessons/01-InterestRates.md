@@ -4,7 +4,7 @@
 
 ## Summary
 
-**Interest Rate**
+###Interest Rate
 
 Let P = Principle, r = nominal interest rate, T is total duration in years, and n = the number of times the principle is compounded per year
 
