@@ -39,7 +39,7 @@ In the perspective of someone buying, the forward has value if the current price
 Payoff($S_{0}$) = $N(S_{T} - K)$
 
 
-**Insert profit graph**
+[Buyer Forward Payoff Image](/Images/BuyerForwardPayoff.png)
 
 
 The reverse is true for the counterpart selling, the forward has value if the current price $S_{T} < K$. This is because they gain $K- S_{T}$ by having the forward and forcing a sale at a higher price than market. Therefore
@@ -48,7 +48,7 @@ The reverse is true for the counterpart selling, the forward has value if the cu
 Payoff($S_{0}$) = $N(K- S_{T})$
 
 
-**Insert profit graph**
+[Seller Forward Payoff Image](/Images/SellerForwardPayoff.png)
 
 
 ### Options
@@ -68,7 +68,7 @@ If $S_{T} > K$ the option is used to save $S_{T} - K$
 If $S_{T} < K$$ the option is not used and the person will buy at the market price instead.
 
 
-**Insert profit graph**
+[Call Option Payoff Image](/Images/CallOptionPayoff.png)
 
 
 In the perspective of someone with a pull option:
@@ -76,7 +76,7 @@ In the perspective of someone with a pull option:
 Under similar logic as stated earlier their profic graph looks like:
 
 
-![Put Option Payoff](/Images/PutOptionPayoff.png)
+[Put Option Payoff Image](/Images/PutOptionPayoff.png)
 
 
 Notation:
