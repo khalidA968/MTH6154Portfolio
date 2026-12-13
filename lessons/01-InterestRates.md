@@ -170,7 +170,7 @@ Suppose **$P$** is deposited in a bank account with interest continuously compou
 
 
 
-**3_{b})** Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
+$\boldsymbol{3b)}$ Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
 
 ## Spreadsheet
