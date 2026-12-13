@@ -179,5 +179,7 @@ $c = \frac{\frac{13500}{e^{0.12}} + \frac{24000}{e^{0.16}}}{2609} = 12.4$ years
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/03-Immunisation.xlsx)
+
+
+
