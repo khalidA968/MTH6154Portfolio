@@ -175,5 +175,9 @@ $\boldsymbol{3b)}$ Balance at time t     $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx)
+
+The spreadsheet takes in the principle, nominal interest, compounding frequency, and total years of growth as inputs and calculates the final principal value and the effective interest rate.
+
+Change any of the inputs and see how the effective interest rate and final value are affected.
+
