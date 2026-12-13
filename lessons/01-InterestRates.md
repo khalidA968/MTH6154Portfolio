@@ -26,6 +26,8 @@ $lim_{n}^{\infty} (1+\frac{r}{n})^n \approx e^r$
 
 $r_{inf}  = \text{inflation rate}$
 
+inflation rate can also affect how the principle grows so we need to account for its effect to find the true interest rate $r$
+
 $r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r}$
 
 ### Variable Interest Rate
