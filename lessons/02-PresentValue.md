@@ -90,19 +90,19 @@ notes), worked step by step.
 ## Solved exercises
 
 
-**Question 1:**
+### Question 1:
 
-Calculate the internal rate of return of an investment that, for an initial £1000, gives payments of £500 at the end of the second year and £750 at the end of the fourth year.
+Calculate the internal rate of return of an investment that, for an initial **£1000**, gives payments of **£500** at the end of the second year and £750 at the end of the fourth year.
 
-Remark: In general you cannot find the IRR with a closed formula, but in this case you can.
-
-
-
-**Solution:**
+Remark: In general you cannot find the **IRR** with a closed formula, but in this case you can.
 
 
 
-  $1)    P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
+### Solution:
+
+
+
+  $\boldsymbol{1)}$    P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
    
    $1000 = \frac{500}{(1+r)^2} + \frac{750}{(1+r)^4}$
     
@@ -118,7 +118,7 @@ Remark: In general you cannot find the IRR with a closed formula, but in this ca
     
 
 
-**Question 2:**
+### Question 2:
 
 After graduation you have two job offers, both for a fixed term of 3 years:
 
@@ -128,16 +128,16 @@ After graduation you have two job offers, both for a fixed term of 3 years:
 
 By comparing the present values of the pay packages, determine which company offers the better deal if the interest rate is and is compounded
 
-  (i) annually,
+  $\boldsymbol{(i)}$ annually,
   
-  (ii) continuously.
+  $\boldsymbol{(ii)}$ continuously.
 
   
 
-**Solution:**
+### Solution:
 
 
-$2_{i})         r = 0.00375$
+$\boldsymbol{2_{i})}$         r = 0.00375$
 
    $PV(A) = \frac{65000}{1+r} + \frac{75000}{(1+r)^{2}} + \frac{115000}{(1+r)^{3}}$
 
@@ -152,7 +152,7 @@ $2_{i})         r = 0.00375$
 
 
 
-$2_{ii})$                  
+$\boldsymbol{2_{ii})}$                  
 
    $PV(A) = \frac{65000} {e^{0.0375}} + \frac{75000}{e^{0.075}} + \frac{115000}{e^{0.1125}}$
 
