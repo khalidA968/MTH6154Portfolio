@@ -129,28 +129,25 @@ intuitively, if r is very large the duration tends to 1 and if r is very small t
 
 **Question 2:**
 
-Suppose the nominal interest rate is 4% and is continuously compounded. Compute the
+Suppose the nominal interest rate is 4% and is continuously compounded. Compute the following:
 
-  present value,
-  
-  duration,
-  
-  effective duration, and
-  
-  convexity
+-  **present value**,
+-  **duration**,
+-  **effective duration** , and
+-  **convexity**
 
 of the following cash-flow streams:
 
 
-  (a) An investment that pays you £1000 at the end of year 2 and £500 at the end of year 3.
+  $\boldsymbol{(a)}$ An investment that pays you £1000 at the end of year 2 and £500 at the end of year 3.
 
-  (b) A liability that requires you to pay £1500 at the end of years 3 and 4.
+  $\boldsymbol{(b)}$ A liability that requires you to pay £1500 at the end of years 3 and 4.
 
   
 
 **Solution:**
 
-$2_{a})$
+$\boldsymbol{2a)}$
 
 $PV = \frac{1000}{e^{0.08}} + \frac{500}{e^{0.12}} = £1370$
 
@@ -162,7 +159,7 @@ $c = \frac{\frac{4000}{e^{0.08}} + \frac{4500}{e^{0.12}}}{1370} = 5.61$ years
 
 
 
-$2_{b})$
+$\boldsymbol{2b)}$
 
 $PV = \frac{1500}{e^{0.12}} + \frac{500}{e^{0.16}} = £2609$
 
