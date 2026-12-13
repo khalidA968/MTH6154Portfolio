@@ -169,11 +169,21 @@ E(e^{R}) = 0.3e^{0.03} + 0.7e^{0.035} = 1.034070
 
 $\boldsymbol{2d)}$
 
-No because e is not a linear function.
+No because $e$ is not a linear function.
 
 
 ## Spreadsheet
 
 [05-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx)
+
+Change any of the following:
+
+-Principle
+-Starting Interest Rate
+-Expected Interest Rate
+-Final Time in years
+-Standard Deviation
+<img width="358" height="146" alt="image" src="https://github.com/user-attachments/assets/ad6f393e-3cb1-4775-9565-136b149c6b31" />
+and see how the Histogram updates
 
 
