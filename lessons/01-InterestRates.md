@@ -8,7 +8,7 @@
 
 Let P = Principle, r = nominal interest rate, T is total duration in years, and n = the number of times the principle is compounded per year
 
-Interest Rate Formula: $P_{\text{final}} = P(1 + \frac{r}{n})^{nT}$
+**Interest Rate Formula**: $P_{\text{final}} = P(1 + \frac{r}{n})^{nT}$
 
 However comparing interest rates is difficult when things are compounding at different rates, so we use effective interest rate $r_{\text{eff}}$ instead.
 
