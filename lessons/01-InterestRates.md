@@ -133,17 +133,17 @@ $1b_{iv})$    $e^{0.03} -1 = 0.0305 = 3.05%$
 
 
 
-$1c_{i})$    $\frac{0.03 - 0.02}{1 + 0.02} = 0.0098 = 0.98%$
+$\boldsymbol{1c_{i})}$   $\frac{0.03 - 0.02}{1 + 0.02} = 0.0098 = 0.98%$
 
-$1c_{ii})$    $\frac{0.0304- 0.02}{1 + 0.02} = 0.0102 = 1.02%$
+$\boldsymbol{1c_{ii})}$    $\frac{0.0304- 0.02}{1 + 0.02} = 0.0102 = 1.02%$
 
-$1c_{iii})$    1%
+$\boldsymbol{1c_{iii})}$   1%
 
-$1c_{iv})$    1.03%
+$\boldsymbol{1c_{iv})}$    1.03%
 
+$\boldsymbol{1c_{iv})}$
 
-
-$1d)$     $700(1.0302)^{t} = 1000$
+$\boldsymbol{1d)}$     $700(1.0302)^{t} = 1000$
 
 $(1.0302)^{t} = \frac{10}{7}$
 
@@ -159,7 +159,7 @@ t = 11.99 years ~ 12 years
 
 Suppose **$P$** is deposited in a bank account with interest continuously compounded at rate $r(t)$. Write down an expression, in terms of $r(t)$, for:
 
-  **(a)** The yield curve $\bar{t}(t)$.
+  $\boldsymbol{(a)}$ The yield curve $\bar{t}(t)$.
 
   $\boldsymbol{(b)}$ The bank balance at time.
   
