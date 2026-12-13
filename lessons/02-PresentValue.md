@@ -8,7 +8,7 @@ A cash-flow stream is defined as a series of payments, each with an amount and t
 
 However it is difficult to compare cash-flow streams as the value of each future payment is different based on the time it was received due to inflation, interest, etc.
 
-Instead we will use the current value of every future payment as a comparison tool instead
+Instead we will use the current value of every future payment as a comparison tool
 
 **Present Value (PV)**: Used to compare cash-flow streams by comparing the cumulative current value of each of their payments while accounting for interest
 
@@ -41,7 +41,7 @@ Examples of D(T) at different compounding frequencies:
 
 $\frac{1}{(1 + \frac{1}{12}r)^{12T}}$
 
-**Continously**: 
+**Continuously**: 
 
 $\frac{1}{e^{rT}}$
 
@@ -68,7 +68,7 @@ $P = \sum_{i=1}^{n} \frac{a_{i}}{(1+r)^{t_{i}}}$
 
 **Theorem:**
 
-If $P > 0 , a_{i}, t_{i} > 0$ Then the equation above always have a unique solution.
+If $P > 0 , a_{i}, t_{i} > 0$ Then the equation above always has a unique solution.
 
 After solving for r. if $r > r_{\text{eff (market)}}$ Then the investment is a good one
 
@@ -100,7 +100,7 @@ What is the Present Value of the cash-flow stream?
 
 Since this cash flow stream goes on for only 9 years we will map it out using the PV function covered above:
 
-Firstly we generate £2000 on the second,fourth,sixth, and eight years
+Firstly we generate £2000 on the second,fourth,sixth, and eighth years
 
 Secondly we generate £3000 on the third,sixth, and ninth years
 
