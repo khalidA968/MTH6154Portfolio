@@ -4,7 +4,7 @@
 
 ## Summary
 
-Immunisation: structuring assets so that r changes as little as possible
+Immunisation: structuring assets so that they resist against market fluctuation
 
 
 
@@ -39,7 +39,7 @@ There exists a constant   $c_{0} \text{ s.t. } \nu = c_{0}\tau$
 
 If interest rate is continuously compounded then $c_{0} = 1$ and $\nu = \tau$
 
-Otherwise, $\nu = \frac{n}{(1+r)}\tau$
+Otherwise, $\nu = \frac{1}{(1+r)}\tau$
 
 Note: A cash flow with the same $V(r)$ but a larger duration will decrease faster with r than the other
 
@@ -97,7 +97,7 @@ $PV = \frac{2500}{e^{0.21}} = 2026.46$
 
 Now as the interest rate is continuously compounded we know that the effective duration and duration are equal:
 
-$c=\nu$
+$\tau=\nu$
 
 And we calculate the durations using the duration formula with our values subbed in
 
