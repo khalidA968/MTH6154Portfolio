@@ -108,7 +108,7 @@ $PV(a) = \frac{2000}{(1+0.06)^2} + \frac{2000}{(1+0.06)^4} + \frac{2000}{(1+0.06
 
 Then we calculate the PV:
 
-$PV(a) = \text{£}12438.36
+$PV(a) = \text{£}12438.36$
 
 
 
