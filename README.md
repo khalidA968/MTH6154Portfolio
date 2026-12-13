@@ -25,3 +25,4 @@ module MTH6154 Financial Mathematics I.
 - $\mu,\tau,\Delta,\infty,\approx,\geq,\int_{a}^{b},\nu$
 - Asked how to avoid two * in 1 line being registered as text instead of math:
 (solution to use $ followed by ` instead of just $)
+- Asked how to bold maths symbols and learned \boldsymbol
