@@ -90,11 +90,26 @@ Settlement Risk: counterparties that fail to go through with their end of an agr
 
 ## My example
 
-A cash-flow stream generates £2000 every 2 years and £3000 every 3 years for a total of 10 years
+A cash-flow stream generates £2000 every 2 years and £3000 every 3 years for a total of 9 years
+
+The effective interest rate is 6%
 
 What is the Present Value of the cash-flow stream?
 
-**Solution**
+### Solution
+
+Since this cash flow stream goes on for only 10 years we will map it out using the PV function covered above:
+
+Firstly we generate £2000 on the second,fourth,sixth, and eight years
+
+Secondly we generate £3000 on the third,sixth, and ninth years
+
+$PV(a) = \frac{2000}{(1+0.06)^2} + \frac{2000}{(1+0.06)^4} + \frac{2000}{(1+0.06)^6} + \frac{2000}{(1+0.06)^8} + \frac{3000}{(1+0.06)^3} + \frac{3000}{(1+0.06)^6} + \frac{3000}{(1+0.06)^9}$
+
+Then we calculate the PV:
+
+$PV(a) = \text{£}12438.36
+
 
 
 
