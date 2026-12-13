@@ -118,7 +118,7 @@ The amount saved would be equal to:
 
 $N(S_{T}-K) = 20(80-50) = 20(30) = 600$
 
-Thus they would save £800 by using their call option
+Thus they would save £600 by using their call option
 
 $(ii)$ 
 
