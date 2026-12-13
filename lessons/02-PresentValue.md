@@ -19,7 +19,7 @@ To balance Present Values we must have the PV of all assets held be equal to the
 $PV(A) = PV(L)$
 
 
-**Discount Factor**
+### Discount Factor
 
 The Discount factor is the present value of a payment of 1 unit of cash in T years' time.
 
@@ -46,7 +46,7 @@ With instantaneous $r(t)$:
 $\frac{1}{e^{\bar{r}(T)T}}$
 
 
-**Rates of Return**
+### Rates of Return
 
 $R = \frac{P_{\text{final}} - P}{P}$
 
@@ -66,7 +66,7 @@ Theorem: If $P > 0 , a_{i}, t_{i} > 0$ Then the equation above always have a uni
 
 After solving for r. if $r > r_{\text{eff (market)}}$ Then the investment is a good one
 
-**Market Risk**
+### Market Risk
 
 Risk Management: manipulating cash flows to minimise exposure to market fluctuations
 
