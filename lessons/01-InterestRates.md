@@ -39,7 +39,7 @@ Interest rates are not always static and can changing depending on the time t
 
 $r(t)$ = interest rate at time t
 
-$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta text{ principle function at time t}}{\text{principle function at time t}}$
+$r(t) = \frac{P'(t)}{P(t)} = \frac{\Delta \text{ principle function at time t}}{\text{principle function at time t}}$
 
 $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
