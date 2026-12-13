@@ -63,29 +63,65 @@ This gives us an equation for effective interest rate for a given time T that is
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
 notes), worked step by step.
+
+A bank has a nominal interest rate of 5.5%. Calculate the time it would take to reach £10000 starting from £1000 if the interest rate compounded:
+
+- (i) Yearly
+- (ii) Monthly 
+
+### Solution:
+
+$\boldsymbol{1_{i}}$
+
+The formula used is:
+
+$P_{final} = P(1 + \frac{r}{n})^{nT} $
+
+we are solving for T, the number of years it takes to reach £10000. 
+
+n = 1 as we are compounding yearly
+
+After adding what we know:
+
+$10000 = 1000(1 + \frac{0.055}{1})^{T}$
+
+Then we divide through by 1000 and log both sides:
+
+$ln(10) = ln(1 + \frac{0.055}{1})^{T})$
+
+Then we pull out the n from the log and bring both ln parts to 1 side:
+
+$\frac{ln(10)}{1 + 0.055} = T$
+
+After solving we get:
+
+T = 43 Years
+
+$\boldsymbol{1_{i}}$
+
+now we repeat the same steps, this time with n = 12 as it is compounding monthly:
+
+After adding what we know:
+
+$10000 = 1000(1 + \frac{0.055}{12})^{12T}$
+
+Then we divide through by 1000 and log both sides:
+
+$ln(10) = ln(1 + \frac{0.055}{12})^{12T})$
+
+Then we pull out the n from the log and bring both ln parts to 1 side:
+
+$\frac{ln(10)}{\frac{0.055}{12}} = 12T$
+
+After solving we get:
+
+12T = 503.53 Years
+
+T = 41.96 Years
 
 ## Solved exercises
 
