@@ -95,7 +95,7 @@ $ln(10) = ln(1 + \frac{0.055}{1})^{T})$
 
 Then we pull out the n from the log and bring both ln parts to 1 side:
 
-$\frac{ln(10)}{1 + 0.055} = T$
+$\frac{ln(10)}{ln(1 + 0.055)} = T$
 
 After solving we get:
 
@@ -115,7 +115,7 @@ $ln(10) = ln(1 + \frac{0.055}{12})^{12T})$
 
 Then we pull out the n from the log and bring both ln parts to 1 side:
 
-$\frac{ln(10)}{\frac{0.055}{12}} = 12T$
+$\frac{ln(10)}{ln(1+\frac{0.055}{12})} = 12T$
 
 After solving we get:
 
