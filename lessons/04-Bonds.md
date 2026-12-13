@@ -104,6 +104,6 @@ $\boldsymbol{7_{ii})}$          $500000(\frac{0.04}{2})$ = £10000
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/04-Bonds.xlsx)
+[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx)
 
 
