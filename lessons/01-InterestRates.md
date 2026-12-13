@@ -55,6 +55,8 @@ $P(t) = P(0)e^{\bar{r}(t)t}$
 
 $r_{eff}(T) = e^{\bar{r}(T)} - 1$
 
+This gives us an equation for effective interest rate for a given time T that is similar to the one for static interest rates
+
 
 
 
