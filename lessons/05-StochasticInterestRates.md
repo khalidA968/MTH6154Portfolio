@@ -144,7 +144,7 @@ R  = **3%** with probability **0.3** , **3.5%** with probability **0.7**
 
 You place a deposit of in a year’s time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions:
 
-- $\boldsymbol{(a)}$   is the continuously compounded rate, so that cash grows by a factor of $e^R$
+- $\boldsymbol{(a)}$   is the continuously compounded rate, so that cash grows by a factor of $e^{R}$
 - $\boldsymbol{(b)}$   is the effective (spot) rate, so that cash grows by a factor of $(1+R)$
   
 
@@ -167,7 +167,7 @@ $E(P(1+R) = 1.03P(0.3) + 1.035P(0.7) = 1.0335P$
 ### Question 2:
 
 Take the same random interest rate as in Exercise 1,
-and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor .
+and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor $e^{R}$.
 
  - $\boldsymbol{(a)}$   Find the expected rate $E(R)$
  - $\boldsymbol{(b)}$   Find $e^{E(R)}$, the growth factor of your deposit using the expected rate.
@@ -189,7 +189,7 @@ $e^{E(R)} = e^{0.0335} = 1.03406744$
 
 $\boldsymbol{2c)}$
 
-E(e^{R}) = 0.3e^{0.03} + 0.7e^{0.035} = 1.034070
+$E(e^{R}) = 0.3e^{0.03} + 0.7e^{0.035} = 1.034070$
 
 $\boldsymbol{2d)}$
 
