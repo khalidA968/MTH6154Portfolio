@@ -11,7 +11,7 @@
 
 $\textbf{Spot Rates}$ are the  "effective rates" of term dependent interest rates
 
-$(1+s_{T})^T = (1+r_{T})T$
+$(1+s_{T})^{T} = (1+r_{T})T$
 
 solving for $s_{T}$ will result in the spot rate curve
 
@@ -119,15 +119,18 @@ Calculate the Expected Value of the principle after 1 year
 First we need to calculate the expected value of the interest rate R before we find out how much the principle grows to:
 
 
-E(R) = (first probability)(associated interest rate) + (second probability)(associated interest rate)
 
-$E(R) = (0.6)(0.05) + (0.4)(0.08) = 0.03 + 0.032 = 0.062 =$ 6.2% 
+$e^{R} = e^{0.05}$ with probability 0.6 and $e^{0.08}$ with probability 0.4
+
+Therefore the expected value of the growth factor is:
+
+$E(e^{R}) = e^{0.05}(0.6) + $e^{0.08}(0.4) = 1.06400775
 
 Then we multiply the principle by its growth factor:
 
-$500 * e^{0.062} = 531.98$
+$500(1.06400775) = 532.04$
 
-Therefore the expected value of the principle after the one year deposit is £531.98
+Therefore the expected value of the principle after the one year deposit is £532.04
 
 
 ## Solved exercises
@@ -176,7 +179,7 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
 $\boldsymbol{2a)}$
 
-$E(R) = 0.03 * 0.3 + 0.035*0.7 = 0.035 = 3.35%$
+$E(R) = 0.03 * 0.3 + 0.0335*0.7 = 0.035 = 3.35%$
 
 
 $\boldsymbol{2b)}$
