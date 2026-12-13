@@ -106,4 +106,8 @@ $\boldsymbol{7_{ii})}$          $500000(\frac{0.04}{2})$ = £10000
 
 [04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx)
 
+Change any of the inputs in the inputs section and see how the cash flow stream and the coupon price updates
+
+Compare coupon price calculator to Excel's coupon price function
+
 
