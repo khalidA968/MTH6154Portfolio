@@ -7,7 +7,7 @@
 
 
 
-**Spot Rates**
+### Spot Rates
 
 $\textbf{Spot Rates}$ are the  "effective rates" of term dependent interest rates
 
@@ -17,7 +17,7 @@ solving for $s_{T}$ will result in the spot rate curve
 
 
 
-**Forward Rate Agreement (FRA)}**
+### Forward Rate Agreement (FRA)}
 
 A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees to place the principle in a loan/deposit with an $r_{\text{eff}}$ of $f$ for the full duration.
 
@@ -29,7 +29,7 @@ $(1+f_{n_{1},n_{2}})^{n_{2} - n_{1}} = \frac{(1+s_{n_{2}})^{n_{2}}}    {(1+s_{n_
 
 
 
-**Continuously Compounded Rates**
+### Continuously Compounded Rates
 
 Consider future time $t$, let $R(t, t + \Delta T)$ be the continuously compounded rate for deposit valid at time t and maturing at time t + $\Delta T$
 
@@ -42,7 +42,7 @@ $\mu =$ expected interest rate
 $\sigma =$ standard deviation of the interest rate
 
 
-**Lognormal Distribution**
+### Lognormal Distribution
 
 A lognormal random variable is the exponential of a normal random variable:
 
@@ -73,7 +73,7 @@ if $`X_{1} \sim \text{Lognormal}(\mu_{1},\sigma_{1}^{2})  \cdots X_{n} \sim \tex
 $`X_{1}....X_{n} \sim \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+......\sigma^{2}_{n})`$
 
 
-**Rolling deposits**
+### Rolling deposits
 
 Assumptions:
 
