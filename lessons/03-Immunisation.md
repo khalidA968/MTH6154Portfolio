@@ -110,13 +110,13 @@ Therefore the duration and effective duration of this cash-flow is 3 years
 ## Solved exercises
 
 
-**Question 1:**
+### Question 1:
 
 Find the duration of a perpetuity. 
 
 Before any calculation, try to guess intuitively what happens to the duration if the interest rate is very large or very small.
 
-**Solution:**
+### Solution:
 
 PV(Cash flow in perpetuity) = $\frac{C}{1+r} + \frac{C}{(1+r)^2} + \frac{C}{(1+r)^3} + ...$
 
@@ -147,7 +147,7 @@ intuitively, if r is very large the duration tends to 1 and if r is very small t
 
 
 
-**Question 2:**
+### Question 2:
 
 Suppose the nominal interest rate is 4% and is continuously compounded. Compute the following:
 
@@ -165,7 +165,7 @@ of the following cash-flow streams:
 
   
 
-**Solution:**
+### Solution:
 
 $\boldsymbol{2a)}$
 
