@@ -20,7 +20,7 @@ $r_{\text{eff}} = e^r - 1 $
 
 as we limit n to infinity of the original formula to get:
 
-$lim_{n}^{\infty} (1+\frac{r}{n})^n \approx e^r$
+$lim_{n to}^{\infty} (1+\frac{r}{n})^n \approx e^r$
 
 ### Inflation
 
@@ -47,7 +47,7 @@ $P(t) = P(0)e^{\int_{0}^{t} r(u)du}$
 
 $\bar{r}(t)$ = average rate of interest over the interval 0 to t
 
-$\bar{r}(t) = \frac{1}{t}\int_{0}^{t} r(u)d(u)$
+$\bar{r}(t) = \frac{1}{t}\int_{0}^{t} r(u)du$
 
 Using this, we can rewrite the $P(t)$ and $r_{\text{eff}}$ formulas as:
 
