@@ -87,9 +87,29 @@ If a cash-flow is redington immune, small changes in $r$ (market fluctuations) d
 
 Suppose the nominal interest rate is 7% and is continuously compounded. Compute the duration and effective duration
 
-of a cash-flow stream that returns
+of a cash-flow stream that returns £25000 every year.
 
-( a ) An investment that pays you £1000 at the end of year 2 and £500 at the end of year 3.
+### Solution:
+
+This is a cash flow in perpetuity as it does not have an end Therefore:
+
+PV(Cash flow in perpetuity) = $\frac{C}{1+r} + \frac{C}{(1+r)^2} + \frac{C}{(1+r)^3} + ...$
+
+$PV = \frac{C}{r}$
+
+so after entering our cash payments C as 2500 and our interest r as 7% we get:
+
+$PV = \frac{2500}{e^{0.07}} = 2330.98$
+
+Now as the interest rate is continuously compounded we know that the effective duration and duration are equal:
+
+$c=\nu$
+
+And we calculate the duration using the formula:
+
+$\tau = \nu = \frac{\frac{2500}{e^{0.07}} + \frac{1500}{e^{0.12}}}{1370}
+
+
 
 ## Solved exercises
 
