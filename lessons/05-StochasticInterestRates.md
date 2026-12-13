@@ -184,6 +184,6 @@ Change any of the following:
 - Final Time in years
 - Standard Deviation
 
-and see how the Histogram updates
+See how the Histogram updates
 
 
