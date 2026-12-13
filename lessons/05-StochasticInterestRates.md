@@ -183,7 +183,7 @@ Change any of the following:
 -Expected Interest Rate
 -Final Time in years
 -Standard Deviation
-<img width="358" height="146" alt="image" src="https://github.com/user-attachments/assets/ad6f393e-3cb1-4775-9565-136b149c6b31" />
+
 and see how the Histogram updates
 
 
