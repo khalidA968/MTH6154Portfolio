@@ -175,6 +175,6 @@ $\boldsymbol{2_{ii})}$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/02-PresentValue.xlsx)
+[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx)
 
 
