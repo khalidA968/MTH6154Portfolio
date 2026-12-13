@@ -17,11 +17,11 @@ solving for $s_{T}$ will result in the spot rate curve
 
 
 
-### Forward Rate Agreement (FRA)}
+### Forward Rate Agreement (FRA)
 
-A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees to place the principle in a loan/deposit with an $r_{\text{eff}}$ of $f$ for the full duration.
+A FRA is a contract between two times, $n_{1}$ and $n_{2}$, where a party agrees to place the principal in a loan/deposit with an $r_{\text{eff}}$ of $f$ for the full duration.
 
-A principle $P$ at time $n_{1}$ will be worth $P(1+f)^{n_{2} - n_{1}}$ at time $n_{2}$.
+A principal $P$ at time $n_{1}$ will be worth $P(1+f)^{n_{2} - n_{1}}$ at time $n_{2}$.
 
 After signing the agreement the party must deposit the money and fair $f$ is determined using today's spot rate:
 
@@ -35,7 +35,7 @@ Consider future time $t$, let $R(t, t + \Delta T)$ be the continuously compounde
 
 An investment $P$ would then grow to $Pe^{R(t,t + \Delta T)\Delta T}$
 
-We can model this using a normal random variable $R(t, t + \Delta T) ~ N(\mu,\sigma^{2})$
+We can model this using a normal random variable $R(t, t + \Delta T) \sim N(\mu,\sigma^{2})$
 
 $\mu =$ expected interest rate
 
@@ -70,7 +70,7 @@ $\text{Var}(X) = e^{2\mu + \sigma^{2}} (e^{\sigma^2}-1)$
 if $`X_{1} \sim \text{Lognormal}(\mu_{1},\sigma_{1}^{2})  \cdots X_{n} \sim \text{Lognormal}(\mu_{n},\sigma_{n}^{2})`$ are independent then:
 
 
-$`X_{1}....X_{n} \sim \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+......\sigma^{2}_{n})`$
+$`X_{1}....X_{n} \sim \text{Lognormal}(\mu_{1}+......+\mu_{n},\sigma^{2}_{1}+......+\sigma^{2}_{n})`$
 
 
 ### Rolling deposits
@@ -110,13 +110,13 @@ The interest rate for a one year deposit is the following:
 
 R  = 5% with probability 0.6 , 8% with probability 0.4
 
-Suppose the amount deposited for 1 year is £500 and the interest rate is continuously compounded so that the principle grows by $e^R$ 
+Suppose the amount deposited for 1 year is £500 and the interest rate is continuously compounded so that the principal grows by $e^R$ 
 
-Calculate the Expected Value of the principle after 1 year
+Calculate the Expected Value of the principal after 1 year
 
 ### Solution
 
-First we need to calculate the expected value of the interest rate R before we find out how much the principle grows to:
+First we need to calculate the expected value of the interest rate R before we find out how much the principal grows to:
 
 
 
@@ -126,11 +126,11 @@ Therefore the expected value of the growth factor is:
 
 $E(e^{R}) = e^{0.05}(0.6) + e^{0.08}(0.4) = 1.06400775$
 
-Then we multiply the principle by its growth factor:
+Then we multiply the principal by its growth factor:
 
 $500(1.06400775) = 532.04$
 
-Therefore the expected value of the principle after the one year deposit is £532.04
+Therefore the expected value of the principal after the one year deposit is £532.04
 
 
 ## Solved exercises
@@ -161,7 +161,7 @@ $\boldsymbol{1b)}$
 
 P(1+R) = 1.03P with probability 0.3, 1.035P with probability 0.7
 
-$E(P(1+R) = 1.03P(0.3) + 1.035P(0.7) = 1.0335P$
+$E(P(1+R)) = 1.03P(0.3) + 1.035P(0.7) = 1.0335P$
 
 
 ### Question 2:
@@ -172,14 +172,14 @@ and treat it as a continuously compounded annual rate, so that over one year a d
  - $\boldsymbol{(a)}$   Find the expected rate $E(R)$
  - $\boldsymbol{(b)}$   Find $e^{E(R)}$, the growth factor of your deposit using the expected rate.
  - $\boldsymbol{(c)}$   Find $e^{E(R)}$, the expected growth factor.
- - $\boldsymbol{(d)}$  Should $E(e^R)$ $not be the same as $e^{E(R)}$?
+ - $\boldsymbol{(d)}$  Should $E(e^R)$ not be the same as $e^{E(R)}$?
   
 
 ### Solution:
 
 $\boldsymbol{2a)}$
 
-$E(R) = 0.03 * 0.3 + 0.0335*0.7 = 0.035 = 3.35%$
+$E(R) = 0.03 * 0.3 + 0.0335*0.7 = 0.035 =$ 3.35%
 
 
 $\boldsymbol{2b)}$
@@ -202,7 +202,7 @@ No because $e$ is not a linear function.
 
 Change any of the following:
 
-- Principle
+- principal
 - Starting Interest Rate
 - Expected Interest Rate
 - Final Time in years
