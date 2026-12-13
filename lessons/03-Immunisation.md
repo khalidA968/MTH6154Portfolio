@@ -20,7 +20,7 @@ $\boldsymbol{1)}$  **Effective Duration**:
 
 $\nu = \frac{-V'(r)}{V(r)}$
 
-This is nice comparison measure as it is unitless, and since $V(r)$ is decreasing in $r$, $\nu$ is normally positive.
+This is a nice comparison measure as it is unitless, and since $V(r)$ is decreasing in $r$, $\nu$ is normally positive.
 
 $\boldsymbol{2)}$ **Duration of a Cash-flow stream**:
 
@@ -67,7 +67,7 @@ $\nu_{A} = \nu_{L}$ which is equivalent to $\tau_{A} = \tau_{L}$
 
 $\boldsymbol{3)}$  **Convexity**: 
 
-The convexities of all the assets is greater than or equal to the convexities of all the liabilities
+The convexities of all the assets are greater than or equal to the convexities of all the liabilities
 
 $C_{A} \geq C_{L}$
 
@@ -138,7 +138,7 @@ $\sum_{i=1}^{\infty} (ix^{i-1}) = \frac{ 1 - x - (-x)}{(1-x)^2} = \frac{1}{(1-x)
 
 $\sum_{i=1}^{\infty} (ix^{i}) = \frac{x}{(1-x)^2}$
 
-$\tau = r(\frac{x}{(1-x)^2}) = r(\frac{\frac{1}{1+r}}{ (1 - \frac{1}{1+r})^2} = \frac{r}{\frac{r^2}{1+r}} = \frac{1+r}{r} $
+$\tau = r(\frac{x}{(1-x)^2}) = r(\frac{\frac{1}{1+r}}{ (1 - \frac{1}{1+r})^2}) = \frac{r}{\frac{r^2}{1+r}} = \frac{1+r}{r} $
 
 $\tau = \frac{1+r}{r} $
 
