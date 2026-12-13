@@ -84,8 +84,12 @@ If a cash-flow is redington immune, small changes in $r$ (market fluctuations) d
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+
+Suppose the nominal interest rate is 7% and is continuously compounded. Compute the duration and effective duration
+
+of a cash-flow stream that returns
+
+( a ) An investment that pays you £1000 at the end of year 2 and £500 at the end of year 3.
 
 ## Solved exercises
 
