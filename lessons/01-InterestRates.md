@@ -96,13 +96,13 @@ Suppose you put £700 in a bank account with nominal interest rate 3%.
 
   How much money will be in the bank account three years from now if the interest is:
 
-  (i) Compounded annually?
+  $\boldsymbol{(i)}$ Compounded annually?
 
-  (ii) Compounded monthly?
+  $\boldsymbol{(ii)}$ Compounded monthly?
 
-  (iii) Compounded semi-annually?
+  $\boldsymbol{(iii)}$ Compounded semi-annually?
 
-  (iv) Compounded continuously?
+   $\boldsymbol{(iv)}$ Compounded continuously?
 
   Find the effective interest rates **$r_{eff}$** for each case (i)–(iv) from part (a).
 
@@ -113,23 +113,23 @@ Suppose you put £700 in a bank account with nominal interest rate 3%.
 
 ### Solution:
 
-$1a_{i})$    $700(1.03)^3 = 765$
+$\boldsymbol{1a_{i})}$    $700(1.03)^3 = 765$
 
-$1a_{ii})$   $700(1 + \frac{0.03}{12})^{36} = 766$
+$\boldsymbol{1a_{ii})}$   $700(1 + \frac{0.03}{12})^{36} = 766$
 
-$1a_{iii})$  $700(1+\frac{0.03}{2})^6 = 765$
+$\boldsymbol{1a_{iii})}$  $700(1+\frac{0.03}{2})^6 = 765$
 
-$1a_{iv})$    $700e^{0.09} = 766$
+$\boldsymbol{1a_{iv})}$    $700e^{0.09} = 766$
 
 
 
-$1b_{i})$   3%
+$\boldsymbol{1b_{i})}$   3%
 
-$1b_{ii})$    $(1 + \frac{0.03}{12})^{12} - 1 = 0.0304 = 3.04%$
+$\boldsymbol{1b_{ii})}$    $(1 + \frac{0.03}{12})^{12} - 1 = 0.0304 = 3.04%$
 
-$1b_{iii})$    $(1 + \frac{0.03}{2})^2 - 1 = 0.0302 = 3.02%$
+$\boldsymbol{1b_{iii})}$    $(1 + \frac{0.03}{2})^2 - 1 = 0.0302 = 3.02%$
 
-$1b_{iv})$    $e^{0.03} -1 = 0.0305 = 3.05%$
+$\boldsymbol{1b_{iv})}$    $e^{0.03} -1 = 0.0305 = 3.05%$
 
 
 
@@ -141,7 +141,7 @@ $\boldsymbol{1c_{iii})}$   1%
 
 $\boldsymbol{1c_{iv})}$    1.03%
 
-$\boldsymbol{1c_{iv})}$
+
 
 $\boldsymbol{1d)}$     $700(1.0302)^{t} = 1000$
 
