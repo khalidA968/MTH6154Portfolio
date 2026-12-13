@@ -28,7 +28,7 @@ $r_{inf}  = \text{inflation rate}$
 
 Inflation rate can also affect how the principle grows so we need to account for its effect to find the true interest rate $r$
 
-$r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r}$
+$r_{\text{adjusted for inflation}}= \frac{r-r_{inf}}{1+r_{inf}}$
 
 ### Variable Interest Rate
 
@@ -99,7 +99,9 @@ $\frac{ln(10)}{ln(1 + 0.055)} = T$
 
 After solving we get:
 
-T = 43 Years
+T = 43.006 Years
+
+Therefore it will take 44 years to reach £10000
 
 $\boldsymbol{1_{ii}}$
 
@@ -122,6 +124,8 @@ After solving we get:
 12T = 503.53 Years
 
 T = 41.96 Years
+
+Therefore it will take 42 years to reach £10000
 
 ## Solved exercises
 
