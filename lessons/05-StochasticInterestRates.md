@@ -178,11 +178,11 @@ No because $e$ is not a linear function.
 
 Change any of the following:
 
--Principle
--Starting Interest Rate
--Expected Interest Rate
--Final Time in years
--Standard Deviation
+- Principle
+- Starting Interest Rate
+- Expected Interest Rate
+- Final Time in years
+- Standard Deviation
 
 and see how the Histogram updates
 
